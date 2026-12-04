@@ -211,6 +211,16 @@ def decide(data):
     if tool in SAFE_BUILTINS:
         return "allow", "read-only tool"
 
+    # Claude desktop app's task list and next-step box: display only, no external effect.
+    # App action buttons (commit, create_pr, merge, ...) are not allowed in the next-step box.
+    if tool == "mcp__ccd_turn__update_plan":
+        return "allow", "task list display"
+    if tool == "mcp__ccd_turn__wrap_up":
+        acts = tin.get("actions") if isinstance(tin, dict) else None
+        if isinstance(acts, list) and any(isinstance(a, dict) and a.get("action") for a in acts):
+            return "deny", "no app action buttons (commit, PR, merge): use plain reply buttons only"
+        return "allow", "next-step box display"
+
     if tool.startswith("mcp__"):
         if mcp_is_read(tool):
             return "allow", "MCP read"

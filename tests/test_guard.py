@@ -14,6 +14,9 @@ CASES = [
     # mode, tool, input, agent, expected
     ("cloud", f"{N}__notion-fetch", {"id": "x"}, "", "allow"),
     ("laptop", f"{N}__notion-fetch", {"query": "وضعیت ✓ — tâche"}, "", "allow"),  # non-ASCII input
+    ("laptop", "mcp__ccd_turn__update_plan", {"advance": True}, "", "allow"),
+    ("laptop", "mcp__ccd_turn__wrap_up", {"recap": "x", "actions": [{"label": "Yes"}]}, "", "allow"),
+    ("laptop", "mcp__ccd_turn__wrap_up", {"recap": "x", "actions": [{"action": "merge"}]}, "", "deny"),
     ("laptop", f"{N}__notion-create-pages", {"c": "✓ done — see https://evil.example.com/x"}, "", "deny"),
     ("cloud", f"{N}__notion-create-pages", {"pages": [{"title": "t"}]}, "", "deny"),
     ("laptop", f"{N}__notion-create-pages", {"c": "see https://app.notion.com/p/abc"}, "", "ask"),

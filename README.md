@@ -55,7 +55,9 @@ Start with `docs/SETUP.md`, then `docs/FIRST-TWO-WEEKS.md`.
 4. **GitHub rulesets**: `main` only changes through a PR that **you approve** in GitHub; nobody can push to
    `main` directly; `state` can't be force-pushed or deleted.
 5. **Least privilege**: read-only token for the GitHub MCP; Claude GitHub App only on this repo; cloud runs
-   keep only 3 connectors and Limited network.
+   keep only 3 connectors and Limited network. The GitHub MCP's lockdown mode is **off** (decided
+   2026-12-04): it needs push access to check authors, so with a Read-only bot it broke PR, review and file
+   reads, and it did not hide PR descriptions anyway. Layers 1, 6 and 7 cover text from outsiders.
 6. **Suspicious-text scan** (`scan.py`): flags instruction-like text in anything read.
 7. **Your approval**: preview tables with ⚑ on copied text, max 8 rows.
 8. **Tests**: `tests/test_guard.py` (71 cases) + `tests/injection/` at setup and monthly.
