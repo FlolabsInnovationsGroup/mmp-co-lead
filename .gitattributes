@@ -1,0 +1,5 @@
+# Keep LF line endings everywhere. Without this, Git for Windows may check out run.sh
+# with CRLF and the hooks would fail (and the guard would then block every tool call).
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
