@@ -3,8 +3,8 @@
 Edited by the lead, or by the agent through `/remember` (always with approval).
 
 ## The lead
-- Name: TBD · Notion user: TBD · GitHub: TBD · Discord: TBD
-- Time zone: TBD (all schedules are in UTC until set)
+- Name: Mani Basir · Notion user: `user://395d872b-594c-8151-8bf9-0002101462bb` · GitHub: `manibasiir-ux` · Discord: TBD
+- Time zone: TBD, not confirmed by the lead (all schedules are in UTC until set)
 - Working hours: TBD
 
 ## How to brief me
