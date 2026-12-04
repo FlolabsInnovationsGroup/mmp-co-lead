@@ -33,20 +33,24 @@ do not search for a replacement and silently use it.
 | `Parent-task` / `Sub-tasks` | relation | |
 | `Description` | text | Include the source link(s) |
 | `Files & URLs` | files/links | |
-| `GitHub PR` | url | **To be added at setup** (first approved action). Used by the "Done without code" check |
+| (no `GitHub PR` column) | | The database is shared by all FloLabs teams, so none is added. PRs are matched to tasks as in `reference/flags.md` → "Matching PRs to tasks" |
 | `Last edited time` | auto | Used by the "stale" check |
 
 People values are Notion user IDs (`user://...`), never names. Look them up in `memory/team.md`.
 
 ## Zoom (FloLabs Zoom meeting archive connector, read-only)
 
-| Meeting | Archive team | Title | Usual time |
+| Meeting | `list_meetings` arguments | Title | Usual time |
 |---|---|---|---|
-| Multimodal Perception weekly | `pm/multi-modal-perception` | "Multi-modal perception team meeting" | Fridays ~18:30 UTC |
-| Technical | `pm/technical` | "Technical Meeting" | Tuesdays ~18:00 UTC (last seen 2026-10-28) |
+| Multimodal Perception weekly | `account: "pm"`, `team: "multi-modal-perception"` | "Multi-modal perception team meeting" | Fridays ~18:30 UTC |
+| Technical | `account: "pm"`, `team: "technical"` | "Technical Meeting" | Tuesdays ~18:00 UTC (last seen 2026-10-28) |
 | PM Office | **unknown, not found in the archive** | TBD | Ask the lead for the exact title |
 
-Cheapest path: `list_meetings` (by team/date) → `get_summary` → `find_in_transcript` / `get_transcript` only when needed.
+**Pass account and team separately.** `team: "pm/multi-modal-perception"` returns "No meetings found"
+(checked 2026-12-04). If a team that normally has meetings returns none, report the source as ✗ (no data),
+never as "no meetings".
+
+Cheapest path: `list_meetings` (by account, team and date) → `get_summary` → `find_in_transcript` / `get_transcript` only when needed.
 Cite transcripts as `meeting_key @ HH:MM:SS`.
 
 ## GitHub

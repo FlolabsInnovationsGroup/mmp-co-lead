@@ -91,7 +91,7 @@ git config user.email "<bot-id>+flolabs-colead-bot@users.noreply.github.com"
 | # | Do | Test |
 |---|---|---|
 | F1 | Duplicate the lead page once as a backup (Notion ⋯ → Duplicate) | Backup exists |
-| F2 | Ask: *"Propose adding a URL property 'GitHub PR' to the Tasks data source."* Approve | Property visible |
+| F2 | ~~Add a 'GitHub PR' property~~ **Dropped 2026-12-04**: the Tasks database is shared by all FloLabs teams. PRs link their task instead (PR template, step H2) | — |
 | F3 | `/update-lead-page all`. Approve the layout and title. Old content moves under "Lead notes" unchanged | 8 sections + Lead notes |
 
 ## G. Cloud runs (~40 min)

@@ -8,8 +8,9 @@ description: After a team meeting, turn the transcript into cited action items, 
 Follow the start routine in `CLAUDE.md` first.
 
 1. **Find meetings** in the Zoom archive since the newest `.state/drafts/*-meeting.md`:
-   team `pm/multi-modal-perception` (title "Multi-modal perception team meeting") and team `pm/technical`
-   ("Technical Meeting"). Skip any other team or title. If none: write one run-log line and stop.
+   `list_meetings` with `account: "pm"` and `team: "multi-modal-perception"` (title "Multi-modal perception
+   team meeting"), then `account: "pm"` and `team: "technical"` ("Technical Meeting"). Pass account and team
+   separately (see `reference/sources.md`). Skip any other team or title. If none: write one run-log line and stop.
 2. For each meeting, send the meeting key and the roster names from `memory/team.md` to the
    `meeting-analyst` subagent. Use its JSON as-is; do not re-read the transcript yourself.
 3. **Match** each *commitment* against existing tasks (ask `notion-reader` for team tasks updated in the
