@@ -5,3 +5,4 @@ One line per run. Newest at the bottom.
 
 2026-12-01 00:00 UTC | setup | none | - | state branch created | -
 2026-12-04 --:-- UTC | laptop (local-only) | start-routine | sources: GH ✓ N ✓ Z ✓ (team pm/multi-modal-perception returned 0 meetings) | none | clock read blocked by guard; no snapshots yet; Zoom team key may be wrong
+2026-12-04 --:-- UTC | laptop (local-only) | daily-check | sources: GH ✓ N ✓ Z – | snapshot, daily brief, 3 follow-up drafts; flags: 2 OVERDUE, 4 PR_WAITING_ON_LEAD, 20 STALE, 2 LONG_HOLD, NO_OWNER on all active tasks | GitHub 403 on review reads; Notion GitHub PR column missing; memory mismatch: project-state.md says Ahsan Yasin owns orchestrator, live task has no Ahsan

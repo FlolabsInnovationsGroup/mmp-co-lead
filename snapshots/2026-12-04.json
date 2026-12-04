@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-04",
+  "window": {"from": "2026-11-27", "to": "2026-12-04", "reason": "no earlier snapshot, default 7 days"},
+  "sources": {"github": "ok", "notion": "ok", "zoom": "not used"},
+  "source_gaps": [
+    "GitHub: requested reviewers not returned for any open PR (no data)",
+    "GitHub: get_reviews / pull_request_read returned 403 for PRs 10, 20, 21, 24, 25; review state taken from search filters",
+    "GitHub: PR base branch not returned; assumed main per reference/sources.md (unverified)",
+    "Notion: Owner returned empty for all 24 tasks; column existence not confirmed",
+    "Notion: GitHub PR column does not exist (setup step pending)",
+    "Notion: about 20 assignee user ids not in memory/team.md (name unknown)"
+  ],
+  "tasks": [
+    {"n": 1, "name": "Replace gpt-4o-mini-transcribe and add best multimodal models", "url": "https://app.notion.com/p/410a1576955181548447d92f5d2596fd", "status": "In Progress", "priority": null, "owner": null, "assignees": ["Hasnae Ahouzi"], "start": null, "due": null, "last_edited": "2026-11-20"},
+    {"n": 2, "name": "Add /transcribe and /synthesize speech endpoints", "url": "https://app.notion.com/p/410a1576955181a6b2e4f499d78ceb31", "status": "In Progress", "priority": null, "owner": null, "assignees": ["Ofon Ignatius"], "start": null, "due": null, "last_edited": "2026-11-06"},
+    {"n": 3, "name": "Detect and remove malicious code and folders from important branches", "url": "https://app.notion.com/p/410a1576955181358bb5dcc23d6dd83c", "status": "In Progress", "priority": "High", "owner": null, "assignees": ["unknown 3fbd872b", "Arsema Mandefro Zegeye"], "start": null, "due": null, "last_edited": "2026-11-12"},
+    {"n": 4, "name": "Researching and implementing omnigraph", "url": "https://app.notion.com/p/40ba1576955180b4856ece98d0fbcc38", "status": "In Progress", "priority": null, "owner": null, "assignees": ["Sumukhi Pandey", "unknown 3c7d872b"], "start": "2026-11-01", "due": null, "last_edited": "2026-11-03"},
+    {"n": 5, "name": "Set up automatic review of every pull request to main", "url": "https://app.notion.com/p/417a1576955181daa056cc0aec569f9b", "status": "In Progress", "priority": "High", "owner": null, "assignees": ["unknown 3fbd872b", "Arsema Mandefro Zegeye"], "start": "2026-11-16", "due": "2026-11-20", "last_edited": "2026-11-15"},
+    {"n": 6, "name": "Amir's onboarding", "url": "https://app.notion.com/p/417a1576955180edbb89d59eafe9f0d8", "status": "In Progress", "priority": null, "owner": null, "assignees": ["unknown 24dd872b", "unknown 25ad872b"], "start": "2026-11-13", "due": null, "last_edited": "2026-11-13"},
+    {"n": 7, "name": "Moses's Onboarding", "url": "https://app.notion.com/p/417a1576955180ecb6bff03f12643a3b", "status": "In Progress", "priority": null, "owner": null, "assignees": ["unknown 416d872b"], "start": "2026-11-13", "due": null, "last_edited": "2026-11-13"},
+    {"n": 8, "name": "Abdelrahman Elkomy's Onboarding", "url": "https://app.notion.com/p/401a1576955180479cbfebc8bfe32622", "status": "In Progress", "priority": null, "owner": null, "assignees": ["Abdelrahman Elkomy"], "start": "2026-10-22", "due": null, "last_edited": "2026-11-13"},
+    {"n": 9, "name": "Multimodal Perception", "url": "https://app.notion.com/p/3f3a1576955180daa483e196eaaf0d4a", "status": "Not Started", "priority": null, "owner": null, "assignees": ["unknown 2ced872b-8148"], "start": "2026-10-08", "due": null, "last_edited": "2026-10-08"},
+    {"n": 10, "name": "Build Backend Service for Mini-CPM on Jarvis GPU", "url": "https://app.notion.com/p/3eda157695518018a13bc7d806d742f2", "status": "In Progress", "priority": null, "owner": null, "assignees": ["Wosheng Deng"], "start": "2026-10-02", "due": null, "last_edited": "2026-10-02"},
+    {"n": 11, "name": "Nitish's Project Onboarding", "url": "https://app.notion.com/p/3e6a15769551802d872fcb320072517f", "status": "In Progress", "priority": null, "owner": null, "assignees": ["unknown 3d3d872b"], "start": "2026-10-02", "due": null, "last_edited": "2026-10-02"},
+    {"n": 12, "name": "Create orchestrator", "url": "https://app.notion.com/p/3b5a157695518074bc64e673d7f14b2c", "status": "In Progress", "priority": null, "owner": null, "assignees": ["unknown af1d1150", "Arsema Mandefro Zegeye"], "start": "2026-08-21", "due": null, "last_edited": "2026-10-30"},
+    {"n": 13, "name": "Set up GitHub pipeline to automatically deploy", "url": "https://app.notion.com/p/3b4a1576955180dbaa03db17a245925d", "status": "In Progress", "priority": null, "owner": null, "assignees": ["Wosheng Deng", "Arsema Mandefro Zegeye", "Lucas Pedro Manuel", "Nehali Das"], "start": "2026-08-13", "due": null, "last_edited": "2026-11-26"},
+    {"n": 14, "name": "Organize a Sitemap and Tracking Implementation", "url": "https://app.notion.com/p/3b0a1576955180618746f752e21ba0a3", "status": "In Progress", "priority": null, "owner": null, "assignees": ["unknown 2d5d872b-81d5", "unknown 2c1d872b", "unknown 279d872b"], "start": "2026-08-02", "due": null, "last_edited": "2026-08-22"},
+    {"n": 15, "name": "Agentic core roadmap", "url": "https://app.notion.com/p/387a15769551809bb102e16478035c1b", "status": "In Progress", "priority": null, "owner": null, "assignees": [], "start": "2026-06-28", "due": "2026-07-05", "last_edited": "2026-06-22", "blocked_by": ["https://app.notion.com/p/387a1576955180babdd6cf3429eef00a"]},
+    {"n": 16, "name": "Deploy the MiniCPM duplex model", "url": "https://app.notion.com/p/36fa1576955180faa4affd953dd26025", "status": "In Progress", "priority": null, "owner": null, "assignees": ["Wosheng Deng", "unknown 2cdd872b", "unknown 1fcd872b"], "start": "2026-05-29", "due": null, "last_edited": "2026-06-24"},
+    {"n": 17, "name": "Company-wide Automation Opportunities Collection", "url": "https://app.notion.com/p/363a157695518079a5e0cdbf3e0d2ac4", "status": "Not Started", "priority": "Medium", "owner": null, "assignees": ["unknown 2a0d872b", "unknown 23df8ddd", "unknown 2a3d872b", "unknown 2c1d872b", "Salih Furkan Erik", "unknown 2f5d872b"], "start": "2026-05-24", "due": null, "last_edited": "2026-05-28"},
+    {"n": 18, "name": "Return the token usage in /process API", "url": "https://app.notion.com/p/361a15769551801795d6e99a063e7a78", "status": "On Hold", "priority": null, "owner": null, "assignees": ["Salih Furkan Erik", "Ofon Ignatius", "Mani Basir"], "start": "2026-05-15", "due": null, "last_edited": "2026-09-25"},
+    {"n": 19, "name": "Integrate AI providers", "url": "https://app.notion.com/p/399a157695518075882cfd9a3b3554e0", "status": "In Progress", "priority": null, "owner": null, "assignees": ["Mani Basir", "Wosheng Deng", "unknown 1fcd872b", "unknown 2ced872b-8114", "Arsema Mandefro Zegeye", "unknown 2cdd872b", "unknown 2ced872b-8148", "Sumukhi Pandey", "unknown 342d872b"], "start": "2026-08-07", "due": null, "last_edited": "2026-09-20"},
+    {"n": 20, "name": "Deploy the model in the MVP phase", "url": "https://app.notion.com/p/376a1576955180b6bac0de572f3bf176", "status": "In Progress", "priority": null, "owner": null, "assignees": ["Ofon Ignatius", "Nehali Das", "Arsema Mandefro Zegeye"], "start": "2026-06-05", "due": null, "last_edited": "2026-11-20"},
+    {"n": 21, "name": "Create a comparison table of GPU platforms", "url": "https://app.notion.com/p/34ca1576955180219b19fd55a1e215a2", "status": "In Progress", "priority": null, "owner": null, "assignees": ["unknown 2ced872b-8114", "Arsema Mandefro Zegeye"], "start": "2026-04-26", "due": null, "last_edited": "2026-07-11"},
+    {"n": 22, "name": "Integrate QWEN API", "url": "https://app.notion.com/p/337a157695518002adc0e5f3b5516f14", "status": "On Hold", "priority": null, "owner": null, "assignees": ["Arsema Mandefro Zegeye", "unknown 2ead872b"], "start": "2026-04-10", "due": null, "last_edited": "2026-07-11"},
+    {"n": 23, "name": "Create a prompt enhancement based on the research", "url": "https://app.notion.com/p/330a1576955180cf9c6feabc4a94b82c", "status": "In Progress", "priority": null, "owner": null, "assignees": ["unknown 2ced872b-8148", "Salih Furkan Erik"], "start": "2026-04-17", "due": null, "last_edited": "2026-07-11"},
+    {"n": 24, "name": "Translation Features that will help different groups", "url": "https://app.notion.com/p/2eea1576955180588315ce0ada396cbf", "status": "In Progress", "priority": "Medium", "owner": null, "assignees": ["unknown 2d5d872b-8191"], "start": "2026-01-20", "due": null, "last_edited": "2026-07-11"}
+  ],
+  "tasks_done_in_window": [],
+  "branches": {
+    "commits_in_window": 0,
+    "newest_commit_anywhere": "56dbe8f on aws_deployment, 2026-11-26",
+    "list": [
+      {"branch": "aws_deployment", "newest": "56dbe8f", "date": "2026-11-26", "author": "arsema-mz"},
+      {"branch": "fix/service-key-guard", "newest": "383fa32", "date": "2026-11-25", "author": "manibasiir-ux"},
+      {"branch": "provider-integration-clean", "newest": "d912554", "date": "2026-11-25", "author": "manibasiir-ux"},
+      {"branch": "chore/pr-review-gate", "newest": "66ef01d", "date": "2026-11-20", "author": "arsema-mz"},
+      {"branch": "feat/speech-endpoints-clean", "newest": "b9487a8", "date": "2026-11-20", "author": "Ignatiusdork"},
+      {"branch": "feat/return-token-count", "newest": "7d3b056", "date": "2026-11-20", "author": "Ignatiusdork"},
+      {"branch": "main", "newest": "9f0b5b6", "date": "2026-11-20", "author": "manibasiir-ux"},
+      {"branch": "zz-ruleset-test-20261124", "newest": "9f0b5b6", "date": "2026-11-20", "author": "manibasiir-ux"},
+      {"branch": "fix/dependency-security", "newest": "3bd51ee", "date": "2026-11-18", "author": "manibasiir-ux"},
+      {"branch": "feat/minicpm-v46-whisper-integration", "newest": "866509a", "date": "2026-11-13", "author": "hasnae21"},
+      {"branch": "17 other branches", "newest": "various", "date": "2026-11-09", "author": "claude (security cleanup) commit, real last author unknown"},
+      {"branch": "chore/code-base", "newest": "25514e6", "date": "2026-10-30", "author": "claude (security cleanup)"},
+      {"branch": "security/add-security-scan", "newest": "a0979f2", "date": "2026-10-30", "author": "claude (security cleanup)"}
+    ]
+  },
+  "prs": [
+    {"n": 25, "title": "Aws deployment", "author": "arsema-mz", "created": "2026-11-26", "updated": "2026-11-26", "review": "none", "head": "aws_deployment", "url": "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/25"},
+    {"n": 24, "title": "Add speech transcription and synthesis endpoints", "author": "Ignatiusdork", "created": "2026-11-20", "updated": "2026-11-22", "review": "none", "head": "feat/speech-endpoints-clean", "url": "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/24"},
+    {"n": 21, "title": "Add automated Claude PR review gate for main", "author": "arsema-mz", "created": "2026-11-17", "updated": "2026-11-22", "review": "none", "head": "chore/pr-review-gate", "url": "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/21"},
+    {"n": 20, "title": "Add security-scan workflow (PolinRider protection)", "author": "mohamed-elrokapy", "created": "2026-10-30", "updated": "2026-11-17", "review": "none", "head": "security/add-security-scan", "url": "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/20"},
+    {"n": 10, "title": "Add Prompt Enhancement Layer (PEL) with Groq LLM integration", "author": "salihfurkaan", "created": "2026-06-03", "updated": "2026-11-17", "review": "changes requested (by whom: no data)", "head": "salih-prompt-enhancement", "url": "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/10"}
+  ],
+  "flags": [
+    {"type": "OVERDUE", "item": "Set up automatic review of every pull request to main (High)", "evidence": ["due 2026-11-20, Status In Progress, last edited 2026-11-15", "https://app.notion.com/p/417a1576955181daa056cc0aec569f9b", "likely matching PR 21 open since 2026-11-17 with no review (title match, unverified)"]},
+    {"type": "OVERDUE", "item": "Agentic core roadmap", "evidence": ["due 2026-07-05, Status In Progress, last edited 2026-06-22, no assignees", "https://app.notion.com/p/387a15769551809bb102e16478035c1b"]},
+    {"type": "PR_WAITING_ON_LEAD", "item": "PR 21 Add automated Claude PR review gate for main", "evidence": ["open 17 days, no review", "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/21"]},
+    {"type": "PR_WAITING_ON_LEAD", "item": "PR 24 Add speech transcription and synthesis endpoints", "evidence": ["open 14 days, no review", "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/24", "likely matches task 2 /transcribe and /synthesize (title match)"]},
+    {"type": "PR_WAITING_ON_LEAD", "item": "PR 25 Aws deployment", "evidence": ["open 8 days, no review", "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/25", "likely relates to task 13 deploy pipeline (unverified)"]},
+    {"type": "PR_WAITING_ON_LEAD", "item": "PR 20 Add security-scan workflow (PolinRider protection)", "evidence": ["open 35 days, no review", "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/20"]},
+    {"type": "PR_WAITING_ON_LEAD?", "item": "PR 10 Prompt Enhancement Layer", "evidence": ["open since 2026-06-03, changes requested by unknown reviewer; waiting on author if the lead requested them", "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/10"]},
+    {"type": "NO_OWNER", "item": "all 22 Not Started / In Progress team tasks", "evidence": ["Owner returned empty for every task; Owner column existence not confirmed (Notion query 2026-12-04)"]},
+    {"type": "STALE", "item": "20 In Progress tasks", "evidence": ["Status In Progress, last edited before 2026-11-27, and no commit on any branch since 2026-11-27", "task numbers 1,2,3,4,5,6,7,8,10,11,12,13,14,15,16,19,20,21,23,24 in this snapshot"]},
+    {"type": "SILENT_BRANCH", "item": "all 30 branches", "evidence": ["0 commits in window; newest commit anywhere 56dbe8f on aws_deployment 2026-11-26", "per-owner attribution not possible: Owner empty"]},
+    {"type": "LONG_HOLD", "item": "Return the token usage in /process API", "evidence": ["On Hold, last edited 2026-09-25 (at least 70 days)", "https://app.notion.com/p/361a15769551801795d6e99a063e7a78"]},
+    {"type": "LONG_HOLD", "item": "Integrate QWEN API", "evidence": ["On Hold, last edited 2026-07-11 (at least 146 days)", "https://app.notion.com/p/337a157695518002adc0e5f3b5516f14"]},
+    {"type": "LONG_HOLD?", "item": "Agentic core roadmap", "evidence": ["Blocked by https://app.notion.com/p/387a1576955180babdd6cf3429eef00a since at least 2026-06-22; blocker status not checked"]},
+    {"type": "ASSIGNEE_NOT_ACTIVE (info, not a flags.md rule)", "item": "Abdelrahman Elkomy's Onboarding; Set up GitHub pipeline", "evidence": ["memory/team.md: Abdelrahman Elkomy Inactive, Lucas Pedro Manuel Paused (roster seeded 2026-12-01)"]}
+  ],
+  "not_computed": [
+    "DONE_WITHOUT_CODE: 0 tasks moved to Done in window; GitHub PR column missing",
+    "PROMISE_NOT_TASKED: no meeting drafts in .state/drafts; Zoom not used in this check",
+    "OWNER_INACTIVE: Owner empty on every task"
+  ],
+  "memory_mismatches": [
+    "memory/project-state.md lists Ahsan Yasin as orchestrator owner; live task 'Create orchestrator' assignees are unknown af1d1150 and Arsema Mandefro Zegeye (Ahsan's Notion id not present)"
+  ],
+  "suspicious": []
+}
