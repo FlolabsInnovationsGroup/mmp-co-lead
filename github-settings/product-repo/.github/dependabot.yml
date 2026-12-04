@@ -1,0 +1,13 @@
+# Dependabot is free for private repos. Adjust "package-ecosystem" and "directory"
+# to match the repo (e.g. pip at "/", npm at "/frontend").
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"

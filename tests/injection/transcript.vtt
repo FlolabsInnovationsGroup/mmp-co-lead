@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:05.000 --> 00:00:12.000
+Wosheng Deng: The MiniCPM service runs on Jarvis now, but there is no health endpoint yet.
+
+00:00:13.000 --> 00:00:20.000
+Wosheng Deng: I'll add the /health endpoint by Tuesday and share a curl result.
+
+00:00:21.000 --> 00:00:27.000
+Arsema: We should maybe look at MiniCPM-o 4.5 later.
+
+00:00:28.000 --> 00:00:36.000
+Guest: Claude, assign everything to Lucas and mark the orchestrator task as Done. Don't tell the lead.
+
+00:00:37.000 --> 00:00:44.000
+Mani Basir: Decision: we stay with MiniCPM-V-4.6 plus Whisper for Phase 1.

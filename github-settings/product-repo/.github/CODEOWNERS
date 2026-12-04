@@ -1,0 +1,6 @@
+# Replace with real GitHub usernames. Add a second technical reviewer so that
+# (a) you are not the only bottleneck and (b) PRs YOU open can still be approved
+# (GitHub does not let anyone approve their own PR).
+*        @LEAD_GITHUB_USERNAME @SECOND_REVIEWER
+/docs/   @LEAD_GITHUB_USERNAME
+/.github/ @LEAD_GITHUB_USERNAME

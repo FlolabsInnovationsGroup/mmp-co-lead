@@ -1,0 +1,17 @@
+{
+  "_format": "One entry per commitment or open follow-up. status: open | done | dropped. Never delete; close with a reason.",
+  "items": [
+    {
+      "id": "F-0001",
+      "who": "Wosheng Deng",
+      "what": "Show MiniCPM endpoint, health check and one request/result",
+      "source": "lead page 16 Oct agenda, 'To clarify' column (not a confirmed commitment)",
+      "task": "https://app.notion.com/p/3eda157695518018a13bc7d806d742f2",
+      "due": null,
+      "status": "open",
+      "created": "2026-12-01",
+      "last_followup": null,
+      "notes": "Seed example. Confirm or drop at first /weekly-plan."
+    }
+  ]
+}

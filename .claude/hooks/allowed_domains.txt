@@ -1,0 +1,9 @@
+# Links allowed inside anything the agent writes (Notion, Sheet, GitHub PR text).
+# One entry per line: a domain (subdomains included), optionally followed by a path prefix.
+# Only the lead edits this file (the guard blocks the agent), through a GitHub PR.
+notion.so
+notion.com
+notion.site
+github.com/flolabsinnovationsgroup
+zoom.us
+docs.google.com
