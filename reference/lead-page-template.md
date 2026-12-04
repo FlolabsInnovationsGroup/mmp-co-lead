@@ -7,6 +7,10 @@ The section `Lead notes` is never touched.
 
 If an edit fails (page too large, marker missing), stop and give the lead the new section text to paste.
 
+Never write file names such as `decisions.md` or `server.py` in page text: Notion turns them into links
+(`http://decisions.md`), and the guard then blocks every later edit of that section. Describe them in words.
+If a section already contains such a link, give the lead the corrected section text to paste instead.
+
 ```markdown
 Multimodal Perception: Lead Dashboard
 Last updated by the co-lead: <YYYY-MM-DD HH:MM UTC> · sources: GH ✓ Notion ✓ Zoom ✓
@@ -26,7 +30,7 @@ Last updated by the co-lead: <YYYY-MM-DD HH:MM UTC> · sources: GH ✓ Notion �
 | Workstream | Owner | Status | Last evidence | Next step |
 
 ‹‹4-DECISIONS››
-## 4. Latest decisions (last 10, full log in memory/decisions.md)
+## 4. Latest decisions (last 10, full log in the co-lead's decision log)
 | ID | Date | Decision | Source |
 
 ‹‹5-FOLLOWUPS››
