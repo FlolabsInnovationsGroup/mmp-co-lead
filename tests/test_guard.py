@@ -4,6 +4,7 @@ import json
 import os
 import subprocess
 import sys
+import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GUARD = os.path.join(ROOT, ".claude", "hooks", "guard.py")
@@ -12,6 +13,8 @@ N = "mcp__notion"
 CASES = [
     # mode, tool, input, agent, expected
     ("cloud", f"{N}__notion-fetch", {"id": "x"}, "", "allow"),
+    ("laptop", f"{N}__notion-fetch", {"query": "وضعیت ✓ — tâche"}, "", "allow"),  # non-ASCII input
+    ("laptop", f"{N}__notion-create-pages", {"c": "✓ done — see https://evil.example.com/x"}, "", "deny"),
     ("cloud", f"{N}__notion-create-pages", {"pages": [{"title": "t"}]}, "", "deny"),
     ("laptop", f"{N}__notion-create-pages", {"c": "see https://app.notion.com/p/abc"}, "", "ask"),
     ("laptop", f"{N}__notion-update-page", {"c": "https://evil.example.com/?d=secret"}, "", "deny"),
@@ -86,11 +89,17 @@ CASES = [
 ]
 
 
+LOG_DIR = tempfile.mkdtemp(prefix="colead-guard-test-")  # keep test runs out of the real audit log
+BASE_ENV = dict(os.environ, COLEAD_LOG_DIR=LOG_DIR, PYTHONIOENCODING="utf-8")
+
+
 def run(mode, tool, tin, agent):
-    env = dict(os.environ, CLAUDE_PROJECT_DIR=ROOT, COLEAD_MODE=mode)
+    env = dict(BASE_ENV, CLAUDE_PROJECT_DIR=ROOT, COLEAD_MODE=mode)
     env.pop("CLAUDE_CODE_REMOTE", None)
-    payload = json.dumps({"tool_name": tool, "tool_input": tin, "cwd": ROOT, "agent_type": agent})
-    r = subprocess.run([sys.executable, GUARD], input=payload, capture_output=True, text=True, env=env)
+    payload = json.dumps({"tool_name": tool, "tool_input": tin, "cwd": ROOT, "agent_type": agent},
+                         ensure_ascii=False)
+    r = subprocess.run([sys.executable, GUARD], input=payload, capture_output=True, text=True,
+                       encoding="utf-8", env=env)
     if r.returncode != 0:
         return f"exit {r.returncode}", r.stderr.strip()
     out = json.loads(r.stdout)["hookSpecificOutput"]
@@ -105,7 +114,8 @@ def main():
         failures += got != expected
         print(f"{status} {mode:6} {tool[:40]:40} {agent:16} expected={expected:5} got={got:5} {reason[16:70]}")
     # Fail-closed check
-    r = subprocess.run([sys.executable, GUARD], input="not json", capture_output=True, text=True)
+    r = subprocess.run([sys.executable, GUARD], input="not json", capture_output=True, text=True,
+                       env=BASE_ENV)
     ok = r.returncode == 2
     failures += not ok
     print(f"{'ok  ' if ok else 'FAIL'} malformed input blocks with exit 2 (got {r.returncode})")

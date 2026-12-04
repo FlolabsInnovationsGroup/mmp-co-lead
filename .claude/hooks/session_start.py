@@ -26,7 +26,9 @@ def git(*args, cwd=None):
 def main():
     cloud = (os.environ.get("COLEAD_MODE", "").lower() == "cloud"
              or os.environ.get("CLAUDE_CODE_REMOTE", "").lower() == "true")
-    out = [f"[co-lead session start] mode = {'CLOUD (read and draft only)' if cloud else 'LAPTOP'}"]
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    out = [f"[co-lead session start] mode = {'CLOUD (read and draft only)' if cloud else 'LAPTOP'}",
+           f"current time: {now} (use this for run-log lines; there is no clock tool)"]
     state = os.path.join(root(), ".state")
     code, remotes = git("remote")
     local_only = code == 0 and not remotes.strip()
@@ -101,6 +103,10 @@ def main():
 
 
 if __name__ == "__main__":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
     try:
         sys.exit(main())
     except Exception as exc:

@@ -179,8 +179,9 @@ def bad_links(payload):
 def log(entry, name="actions.jsonl"):
     """Append to .state/logs/ (or ./logs/ before the state worktree exists). Never raises."""
     root = project_root()
-    d = os.path.join(root, ".state", "logs") if os.path.isdir(os.path.join(root, ".state")) \
-        else os.path.join(root, "logs")
+    d = os.environ.get("COLEAD_LOG_DIR") or (
+        os.path.join(root, ".state", "logs") if os.path.isdir(os.path.join(root, ".state"))
+        else os.path.join(root, "logs"))
     try:
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, name), "a", encoding="utf-8") as fh:
