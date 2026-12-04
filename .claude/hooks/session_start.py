@@ -28,12 +28,19 @@ def main():
              or os.environ.get("CLAUDE_CODE_REMOTE", "").lower() == "true")
     out = [f"[co-lead session start] mode = {'CLOUD (read and draft only)' if cloud else 'LAPTOP'}"]
     state = os.path.join(root(), ".state")
+    code, remotes = git("remote")
+    local_only = code == 0 and not remotes.strip()
+    if local_only:
+        out.append("LOCAL-ONLY MODE: this repo has no GitHub remote yet. Commit to .state and to local "
+                   "proposal/<date> branches as usual, but do NOT run git push or gh pr create. "
+                   "At the end, tell the lead which local commits are waiting to be pushed later.")
 
     if not os.path.isdir(state):
-        git("fetch", "origin", STATE_BRANCH)
+        if not local_only:
+            git("fetch", "origin", STATE_BRANCH)
         code, msg = git("worktree", "add", ".state", STATE_BRANCH)
         out.append("state worktree created" if code == 0 else f"WARNING: could not create .state worktree: {msg[:200]}")
-    else:
+    elif not local_only:
         code, msg = git("pull", "--ff-only", cwd=state)
         if code != 0:
             out.append(f"WARNING: could not update .state: {msg[:200]}")
@@ -57,7 +64,8 @@ def main():
         if code != 0:
             out.append("WARNING: this folder is not a git clone of mmp-co-lead. Memory and state cannot sync.")
         elif branch == "main" and not dirty:
-            git("pull", "--ff-only")
+            if not local_only:
+                git("pull", "--ff-only")
         else:
             out.append(f"NOTE: repo is on branch '{branch}'" + (" with uncommitted changes" if dirty else "")
                        + ". Finish or switch to main before planning work.")
