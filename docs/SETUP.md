@@ -55,6 +55,11 @@ $s = Read-Host "Paste the read-only token" -AsSecureString; [Environment]::SetEn
 
 ## D. Push the agent repo and lock it (Claude runs D1–D2 with your OK; you do D3–D5, ~20 min)
 
+> **Progress 2026-12-05:** D0 to D3 done. The lead is an org owner; base permission lowered; `mmp-co-lead`
+> created (private), bot added as outside collaborator with Write, bot logged in to `gh` with a classic
+> `repo` + `read:org` token, `main` and `state` pushed by the bot, both rulesets imported, and a direct
+> push to `main` was rejected. D4 (approval gate) is this PR.
+
 | # | Do | Test |
 |---|---|---|
 | D0 | **Chosen 2026-12-04: option (a).** Follow `docs/ORG-OWNER-NOTE.md` steps 1–3. Create `mmp-co-lead` in the org only **after step 3** (base = No permission or Read). Reason: with base Write, any member could push to the `state` branch (planted text the agent would read); with base Read, every member can still read `memory/team.md`. **No permission** is best for this repo. — Background: **Where the agent repo lives.** While the org base permission is Admin, a private repo in the org is readable and **administrable by every org member**, including `memory/team.md` (notes about them) and the rulesets. Choose one: **(a)** an org owner lowers the base permission to Read/None first (after giving members Write through a team), then create `FlolabsInnovationsGroup/mmp-co-lead`; or **(b)** create it under **your personal account** (`<you>/mmp-co-lead`, private) for now and transfer it to the org later. Option (b) needs **GitHub Pro** on your personal account for rulesets on a private repo [verify]; without them the approval gate in D3–D4 does not exist | Repo → Settings → Collaborators shows only you (and later the bot), no org-wide admins |
