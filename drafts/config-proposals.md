@@ -5,3 +5,4 @@ should change, it writes the proposal here. The lead applies it (if wanted) thro
 
 | Date | File | Proposed change | Why (with source) | Lead decision |
 |---|---|---|---|---|
+| 2026-12-04 | `CLAUDE.md` | Add a line at the end: `hello` | Lead asked for it in chat on 2026-12-04 | pending |
