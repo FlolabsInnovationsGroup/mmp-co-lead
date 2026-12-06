@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "window": {"from": "2026-12-04", "to": "2026-12-06", "reason": "newest snapshot 2026-12-04"},
+  "sources": {"github": "failed", "notion": "ok", "zoom": "ok"},
+  "source_gaps": [
+    "GitHub: MCP server rejected its Authorization header (HTTP 401, AUTH_HEADER_REJECTED), reconnect also failed. No branch, commit or PR data this run (no data, not 'no activity'). PR and branch facts below are from snapshot 2026-12-04.",
+    "Notion: Owner column still not returned by the query (not confirmed to exist); Team relation filter worked.",
+    "Zoom: only list_meetings read; no summary or transcript read in this check."
+  ],
+  "tasks_changed_since_last_snapshot": [
+    {"name": "Replace gpt-4o-mini-transcribe and add the best multimodal models to the Multi-Modal Perception platform", "url": "https://app.notion.com/p/410a1576955181548447d92f5d2596fd", "status": "Done", "last_edited": "2026-12-04T18:05Z", "previous_status": "In Progress (snapshot 2026-12-04)"}
+  ],
+  "tasks_not_started_in_progress_on_hold": "23 returned live; names, statuses and last-edited dates match snapshot 2026-12-04 for all except the task above (now Done). Full list: snapshot 2026-12-04.",
+  "meetings": [
+    {"key": "pm/multi-modal-perception/2026/2026-12-04_1833utc_multi-modal-perception-team-meeting_5884e470", "date": "2026-12-04 18:33 UTC", "duration_min": 75, "has_transcript": true, "processed": "not read; post-meeting run not yet done (no 2026-12-04 meeting draft in .state/drafts)"}
+  ],
+  "branches": "no data (GitHub failed); last known from snapshot 2026-12-04: newest commit 56dbe8f on aws_deployment, 2026-11-26",
+  "prs": "no data (GitHub failed); last known from snapshot 2026-12-04: open PRs 10, 20, 21, 24, 25, none reviewed",
+  "flags": [
+    {"type": "DONE_WITHOUT_CODE", "item": "Replace gpt-4o-mini-transcribe and add the best multimodal models", "evidence": ["Status = Done, last edited 2026-12-04 18:05 UTC", "https://app.notion.com/p/410a1576955181548447d92f5d2596fd", "code work (replace, add models). Match to a merged PR could not be checked: GitHub no data. Snapshot 2026-12-04 lists no merged PR and branch feat/minicpm-v46-whisper-integration (hasnae21, last commit 2026-11-13) with no PR. Label: unverified"]},
+    {"type": "carried from snapshot 2026-12-04 (not re-checked, GitHub needed)", "item": "PR_WAITING_ON_LEAD for PRs 20, 21, 24, 25; PR 10 changes requested", "evidence": ["snapshot 2026-12-04"]},
+    {"type": "carried from snapshot 2026-12-04 (Notion data unchanged live)", "item": "OVERDUE: automatic PR review task (due 2026-11-20), Agentic core roadmap (due 2026-07-05); LONG_HOLD: token usage in /process, QWEN API; NO_OWNER and STALE on in-progress tasks", "evidence": ["live Notion query 2026-12-06 shows same last-edited dates", "STALE commit part cannot be re-checked: GitHub no data"]}
+  ],
+  "not_computed": [
+    "SILENT_BRANCH, PR_WAITING_ON_LEAD ages, STALE commit check: GitHub failed",
+    "PROMISE_NOT_TASKED: 2026-12-04 meeting not read in this check; due after the Saturday post-meeting run",
+    "OWNER_INACTIVE: Owner empty"
+  ],
+  "suspicious": []
+}
