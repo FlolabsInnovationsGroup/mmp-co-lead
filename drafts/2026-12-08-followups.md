@@ -10,6 +10,20 @@ Drafts only. Nothing has been sent. The lead sends them on Discord after editing
  "sources": ["PR 21 Claude AI review job log, screenshots from the lead 2026-12-08", ".github/workflows/pr-gate.yml at 0819679 on chore/pr-review-gate (read live 2026-12-08)", "scheduled reviewer is off: the lead, in chat 2026-12-08 (not checked by the co-lead)"]}
 ```
 
+## OmniGraph check-ins (asked by the lead 2026-12-08 15:28 UTC run)
+
+```json
+{"to": "Sumukhi Pandey", "discord": "TBD", "reason_flag": "STALE",
+ "text": "Hi Sumukhi! Checking in on the OmniGraph research. On 27 Nov you mentioned the final evaluation findings and a PR to Arsema within a day or two. Is it finished? If not, what is left, and is anything blocking you? We also missed you at the 4 Dec team meeting. Is anything making the Friday meetings hard to join? Task: https://app.notion.com/p/40ba1576955180b4856ece98d0fbcc38",
+ "sources": ["Notion task Researching and implementing omnigraph, Status In Progress, last edited 2026-11-03", "27 Nov fb6bcbf3 @ 00:21:56 and @ 00:22:14 (Sumukhi Pandey)", "GitHub: no PR mentioning omnigraph, checked 2026-12-08", "4 Dec 5884e470: name not in the transcript"]}
+```
+
+```json
+{"to": "Aysenur Erdem", "discord": "TBD", "reason_flag": "STALE",
+ "text": "Hi Aysenur! Checking in on the OmniGraph research you are doing with Sumukhi. Is it finished? If not, what is left, and is anything blocking you? We also missed you at the 4 Dec team meeting. Is anything making the Friday meetings hard to join? Task: https://app.notion.com/p/40ba1576955180b4856ece98d0fbcc38",
+ "sources": ["27 Nov fb6bcbf3 @ 00:21:56, Sumukhi: me and aysenur are working on that project", "memory/team.md Sumukhi entry (with Aysenur)", "Notion assignee 3c7d872b-594c-81e6-ae90-00023efd9fbd not matched in memory/team.md: unverified that it is Aysenur", "4 Dec 5884e470: name not in the transcript"]}
+```
+
 ## Superseded
 
 The earlier Arsema draft about `test_symlinks_are_not_followed` is no longer needed: Automatic checks on PR 21 are green (Actions screenshots from the lead, 2026-12-08). Patch kept for reference:
