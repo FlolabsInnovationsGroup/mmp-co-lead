@@ -44,7 +44,7 @@ People values are Notion user IDs (`user://...`), never names. Look them up in `
 |---|---|---|---|
 | Multimodal Perception weekly | `account: "pm"`, `team: "multi-modal-perception"` | "Multi-modal perception team meeting" | Fridays ~18:30 UTC |
 | Technical | `account: "pm"`, `team: "technical"` | "Technical Meeting" | Tuesdays ~18:00 UTC (last seen 2026-10-28) |
-| PM Office | **unknown, not found in the archive** | TBD | Ask the lead for the exact title |
+| PM Office | **not in the archive**: held on Discord (see `memory/preferences.md`), no transcript | "PM Office Meeting" | Discord event |
 
 **Pass account and team separately.** `team: "pm/multi-modal-perception"` returns "No meetings found"
 (checked 2026-12-04). If a team that normally has meetings returns none, report the source as ✗ (no data),

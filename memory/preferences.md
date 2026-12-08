@@ -4,7 +4,7 @@ Edited by the lead, or by the agent through `/remember` (always with approval).
 
 ## The lead
 - Name: Mani Basir · Notion user: `user://395d872b-594c-8151-8bf9-0002101462bb` · GitHub: `manibasiir-ux` · Discord: TBD
-- Time zone: TBD, not confirmed by the lead (all schedules are in UTC until set)
+- Time zone: Asia/Tehran (UTC+03:30, no daylight saving), confirmed by the lead 2026-12-08. Show times in UTC plus Tehran time. Cloud schedules already run on Tehran time.
 - Working hours: TBD
 
 ## How to brief me
@@ -30,7 +30,7 @@ Edited by the lead, or by the agent through `/remember` (always with approval).
 ## Meetings in scope
 - "Multi-modal perception team meeting" (pm/multi-modal-perception)
 - "Technical Meeting" (pm/technical)
-- PM Office: **title unknown**, excluded until set here.
+- "PM Office Meeting" (title confirmed by the lead 2026-12-08). Held on Discord, event link: https://discord.com/events/1201887079433502892/1473753183812583699/1580675471769600000 . It is not in the Zoom archive (checked 2026-12-08), so there is no transcript: report it as "no data", never as "no meeting". Do not put the Discord link in Notion (discord.com is not on the link allowlist).
 
 ## Priorities and style notes
 - Move fast to the next demonstrable milestone; every code task needs proof (PR + test or demo).
