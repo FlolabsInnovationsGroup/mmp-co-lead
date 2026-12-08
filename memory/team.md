@@ -13,7 +13,7 @@ Aliases ASH, Manny and Mohamed, and the Atankeu and Amir matches, confirmed by t
 
 | Canonical | Aliases seen | Notion user | GitHub | Discord |
 |---|---|---|---|---|
-| Mani Basir | mani basir, Manny | `user://395d872b-594c-8151-8bf9-0002101462bb` | TBD | TBD |
+| Mani Basir | mani basir, Manny | `user://395d872b-594c-8151-8bf9-0002101462bb` | manibasiir-ux | manibasir |
 | Wosheng Deng | Wosheng | `user://363d872b-594c-81e5-881b-0002c3679a8b` | TBD | TBD |
 | Ofon Ignatius | ofon.ignatius | `user://332d872b-594c-81b6-ad8b-0002f5aae5b7` | TBD | TBD |
 | Nehali Das | nehalidas, nehali das | `user://3a8d872b-594c-81ef-87f1-0002c3c23b9b` | TBD | TBD |
