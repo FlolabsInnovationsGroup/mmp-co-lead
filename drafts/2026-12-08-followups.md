@@ -24,6 +24,14 @@ Drafts only. Nothing has been sent. The lead sends them on Discord after editing
  "sources": ["27 Nov fb6bcbf3 @ 00:21:56, Sumukhi: me and aysenur are working on that project", "memory/team.md Sumukhi entry (with Aysenur)", "Notion assignee 3c7d872b-594c-81e6-ae90-00023efd9fbd not matched in memory/team.md: unverified that it is Aysenur", "4 Dec 5884e470: name not in the transcript"]}
 ```
 
+## Wosheng check-in (asked by the lead, 2026-12-08)
+
+```json
+{"to": "Wosheng Deng", "discord": "TBD", "reason_flag": "STALE",
+ "text": "Hi Wosheng! Quick check on the MiniCPM service on Jarvis. On 27 Nov the Jarvis login was blocked and the credentials were going to be shared with you. Did you get access, and can MiniCPM now answer a request through its endpoint? If something is still blocking you, tell me and I'll help unblock it. Task: https://app.notion.com/p/3eda157695518018a13bc7d806d742f2",
+ "sources": ["Notion task Build Backend Service for Mini-CPM on Jarvis GPU, In Progress, last edited 2026-10-02 (read 2026-12-08)", "27 Nov fb6bcbf3 @ 00:27:57 and @ 00:39:48", "memory/followups.json F-0001 (16 Oct: show endpoint, health check, one request)", "4 Dec 5884e470: MiniCPM status not discussed"]}
+```
+
 ## Superseded
 
 The earlier Arsema draft about `test_symlinks_are_not_followed` is no longer needed: Automatic checks on PR 21 are green (Actions screenshots from the lead, 2026-12-08). Patch kept for reference:

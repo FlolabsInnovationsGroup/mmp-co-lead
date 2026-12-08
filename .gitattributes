@@ -3,3 +3,8 @@
 * text=auto eol=lf
 *.sh text eol=lf
 *.py text eol=lf
+
+# Append-only files: when the laptop and a cloud run both add lines, keep the lines from both sides
+# instead of stopping with a merge conflict (added 2026-12-08 for the .state sync).
+run-log.md merge=union
+logs/*.jsonl merge=union
