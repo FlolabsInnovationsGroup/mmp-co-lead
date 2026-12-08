@@ -9,21 +9,23 @@ Rules: factual and work-related only. No health details, no character judgements
 
 ## Name resolution (aliases → canonical name)
 
+Aliases ASH, Manny and Mohamed, and the Atankeu and Amir matches, confirmed by the lead on 2026-12-08.
+
 | Canonical | Aliases seen | Notion user | GitHub | Discord |
 |---|---|---|---|---|
-| Mani Basir | mani basir | `user://395d872b-594c-8151-8bf9-0002101462bb` | TBD | TBD |
+| Mani Basir | mani basir, Manny | `user://395d872b-594c-8151-8bf9-0002101462bb` | TBD | TBD |
 | Wosheng Deng | Wosheng | `user://363d872b-594c-81e5-881b-0002c3679a8b` | TBD | TBD |
 | Ofon Ignatius | ofon.ignatius | `user://332d872b-594c-81b6-ad8b-0002f5aae5b7` | TBD | TBD |
 | Nehali Das | nehalidas, nehali das | `user://3a8d872b-594c-81ef-87f1-0002c3c23b9b` | TBD | TBD |
 | Arsema Mandefro Zegeye | Arsema | `user://2a1d872b-594c-819a-a665-0002eaf38973` | TBD | TBD |
 | Lucas Pedro Manuel | Lucas Manuel | `user://30dd872b-594c-8141-9e7c-0002396dac57` | TBD | TBD |
-| Ahsan Yasin | M,AHSAN YASIN, ahsan, Ahsen | `user://3a2d872b-594c-819b-9740-0002a55d630d` | TBD | TBD |
+| Ahsan Yasin | M,AHSAN YASIN, ahsan, Ahsen, ASH | `user://3a2d872b-594c-819b-9740-0002a55d630d` | TBD | TBD |
 | Hasnae Ahouzi | hasnae.ahouzi, Hasney | `user://3d9d872b-594c-8188-aa21-0002d3c2fea8` | TBD | TBD |
-| Abdelrahman Elkomy | andelrahman elkomy, Abdlrhman Komy, Andelrahman | `user://236d872b-594c-815a-afdb-0002276a95e9` | TBD | TBD |
+| Abdelrahman Elkomy | andelrahman elkomy, Abdlrhman Komy, Andelrahman, Mohamed, Mohamed Abdelrahman Elkomy | `user://236d872b-594c-815a-afdb-0002276a95e9` | TBD | TBD |
 | Sumukhi Pandey | sumuki | `user://3b2d872b-594c-8150-b283-0002cac8a45d` | TBD | TBD |
 | Aysenur Erdem | Ayşenur Erdem, @Aysenuer | TBD | TBD | TBD |
 | Harshit Aswale | Harry, harry | TBD | TBD | TBD |
-| Atankeu Natanahel | atankeu, Atankeu Tchakoute (same person? confirm) | TBD | TBD | TBD |
+| Atankeu Natanahel | atankeu, Atankeu Tchakoute | TBD | TBD | TBD |
 | Nitish Rana | nitish rana | TBD | TBD | TBD |
 | Machi | machi | TBD | TBD | TBD |
 | Zijun Zhou | jacky | TBD | TBD | TBD |
@@ -31,7 +33,7 @@ Rules: factual and work-related only. No health details, no character judgements
 | Jack LaMaina | | TBD | TBD | TBD |
 | Devu Kaushik | | TBD | TBD | TBD |
 | Moses Haggai | | TBD | TBD | TBD |
-| Amir | amir titi (confirm) | TBD | TBD | TBD |
+| Amir | amir titi | TBD | TBD | TBD |
 | Mohamad Kabalan | kabalan | TBD | TBD | TBD |
 | Salih Furkan Erik | | `user://ef9cb453-a68c-47ca-bfa1-59fc01ffd5ea` | TBD | TBD | 
 
