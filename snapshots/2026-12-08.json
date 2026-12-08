@@ -1,7 +1,8 @@
 {
   "date": "2026-12-08",
   "window": {"from": "2026-12-06", "to": "2026-12-08", "reason": "newest snapshot 2026-12-06"},
-  "sources": {"github": "failed", "notion": "ok", "zoom": "ok"},
+  "sources": {"github": "ok", "notion": "ok (earlier run today)", "zoom": "ok (earlier run today)"},
+  "github_update": "Rerun: GitHub MCP works (get_me ok). Open PRs live: 26 (new, arsema-mz, 2026-12-07, branch aws_auth, mergeable_state blocked), 25, 24, 21, 20, 10. Last merge: PR 22 on 2026-11-20. Review states and per-branch commits not read. Earlier gap note for GitHub is obsolete.",
   "source_gaps": [
     "GitHub: MCP server still rejects its Authorization header (HTTP 401, AUTH_HEADER_REJECTED), reconnect failed again this run. No branch, commit or PR data (no data, not 'no activity'). PR and branch facts are from snapshot 2026-12-04.",
     "Notion: Owner column is empty on every returned row (also on tasks that have Assignees); treated as NO_OWNER.",
