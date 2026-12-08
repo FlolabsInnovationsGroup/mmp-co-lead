@@ -51,7 +51,7 @@ team directly: everything you produce is a draft or a recommendation for the lea
 
 1. Detect mode: if `COLEAD_MODE=cloud` → **cloud mode** (read and draft only). Otherwise **laptop mode**.
 2. Make sure `.state/` exists. If not, run `git fetch origin state` then `git worktree add .state state`.
-   In laptop mode run `git -C .state pull` as well.
+      In laptop mode run `git -C .state pull --no-rebase origin state` as well.
 3. Read: `memory/preferences.md`, `memory/project-state.md`, the last 30 lines of `.state/run-log.md`,
    and the newest file in `.state/briefs/`.
 4. Health check: one cheap read call each to GitHub, Notion, Zoom archive (and the Google Sheet if the
@@ -65,7 +65,7 @@ team directly: everything you produce is a draft or a recommendation for the lea
    `YYYY-MM-DD HH:MM UTC | <mode> | <skill> | sources: GH ✓ N ✓ Z ✗ | <what changed> | <errors>`
    The time is the run's **start** time, copied exactly from the `current time:` line of the session
    start notes. You have no clock: never estimate, add minutes or round a time, here or anywhere else.
-3. Commit and push `.state`: `git -C .state add -A`, `git -C .state commit -m "<skill> <date>"`, `git -C .state push origin state`.
+3. Commit and push `.state`: `git -C .state add -A`, `git -C .state commit -m "<skill> <date>"`, `git -C .state pull --no-rebase origin state`, `git -C .state push origin state`.
 4. Laptop mode only: if `memory/` changed, commit on a `proposal/<date>-memory` branch, push it,
    open a PR (the guard will ask the lead), then switch back to `main`.
 5. Tell the lead in 1 line what you saved and what needs their action.

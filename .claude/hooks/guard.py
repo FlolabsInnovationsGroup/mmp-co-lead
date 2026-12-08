@@ -59,6 +59,7 @@ SAFE_GIT = [re.compile(p) for p in (
     r"^git( -C \.state)? (status|log|diff|show|branch|rev-parse|remote -v)( [A-Za-z0-9_./:~^@=\- ]*)?$",
     r"^git( -C \.state)? fetch( origin)?( [A-Za-z0-9_./\-]+)?$",
     r"^git( -C \.state)? pull( --ff-only)?( origin [A-Za-z0-9_./\-]+)?$",
+    r"^git -C \.state pull --no-rebase origin " + re.escape(STATE_BRANCH) + r"$",
     r"^git worktree (list|add \.state " + re.escape(STATE_BRANCH) + r")$",
     r"^git -C \.state add -A$",
     r"^git -C \.state commit -m " + MSG + r"$",
@@ -182,6 +183,9 @@ def bad_links(payload):
 
 def log(entry, name="actions.jsonl"):
     """Append to .state/logs/ (or ./logs/ before the state worktree exists). Never raises."""
+    machine = "cloud" if (os.environ.get("COLEAD_MODE", "").lower() == "cloud"
+                          or os.environ.get("CLAUDE_CODE_REMOTE", "").lower() == "true") else "laptop"
+    name = name.replace(".jsonl", f"-{machine}.jsonl")
     root = project_root()
     d = os.environ.get("COLEAD_LOG_DIR") or (
         os.path.join(root, ".state", "logs") if os.path.isdir(os.path.join(root, ".state"))

@@ -54,7 +54,9 @@ def main():
         else os.path.join(root, "logs")
     try:
         os.makedirs(d, exist_ok=True)
-        with open(os.path.join(d, "suspicious.jsonl"), "a", encoding="utf-8") as fh:
+        machine = "cloud" if (os.environ.get("COLEAD_MODE", "").lower() == "cloud"
+                              or os.environ.get("CLAUDE_CODE_REMOTE", "").lower() == "true") else "laptop"
+        with open(os.path.join(d, f"suspicious-{machine}.jsonl"), "a", encoding="utf-8") as fh:
             fh.write(json.dumps({
                 "ts": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "tool": data.get("tool_name"),
