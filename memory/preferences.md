@@ -3,7 +3,7 @@
 Edited by the lead, or by the agent through `/remember` (always with approval).
 
 ## The lead
-- Name: Mani Basir · Notion user: `user://395d872b-594c-8151-8bf9-0002101462bb` · GitHub: `manibasiir-ux` · Discord: TBD
+- Name: Mani Basir · Notion user: `user://395d872b-594c-8151-8bf9-0002101462bb` · GitHub: `manibasiir-ux` · Discord: `manibasir`
 - Time zone: Asia/Tehran (UTC+03:30, no daylight saving), confirmed by the lead 2026-12-08. Show times in UTC plus Tehran time. Cloud schedules already run on Tehran time.
 - Working hours: TBD
 
