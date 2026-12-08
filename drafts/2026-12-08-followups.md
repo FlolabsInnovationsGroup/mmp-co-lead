@@ -49,8 +49,27 @@ Not suggested: Atankeu, no task or PR on record in this area; Notion user af1d11
 
 ```json
 {"to": "Ofon Ignatius", "discord": "TBD", "reason_flag": "NEW_TASK",
- "text": "Hi Ofon! Great work on the speech endpoints, they are merged into main now. I have a new task for you, if you have room. Hasnae is away until around 20 Dec, so I would like you to take over the AI provider part: the Multimodal service should be able to call Claude (Anthropic), Grok (xAI) and OpenAI using FloLabs' own API keys.\n\nWhere to start: the provider module on the branch provider-integration-clean. services/provider_integration/adapters/openai.py is the pattern, so add an Anthropic adapter and an xAI adapter the same way, plus their config entries. Please branch from provider-integration-clean.\n\nKeys: never put a key in code, tests, Notion or Discord. Read them from environment variables, and I'll share the keys with you privately.\n\nDone means: one real request through Claude and one through Grok returns an answer, the tests pass, and you open a PR for me to review.\n\nCan you take it, and tell me a rough date by Friday's meeting? Branch: https://github.com/FlolabsInnovationsGroup/multi-modal-perception/tree/provider-integration-clean",
- "sources": ["16 Oct agenda https://app.notion.com/p/3fba15769551817dac06d3ff143b1339: Hasney is adding the APIs for grok, openAI and claude", "IoT agenda 8 Dec https://app.notion.com/p/430a1576955181fdb959dca9e386ed48: Hasnae exams until 20 Dec, paused", "PR 24 merged 2026-12-08 (author Ignatiusdork)", "provider-integration-clean 45a0f88: adapters folder has only openai.py (read live 2026-12-08)"]}
+ "text": "Hi Ofon! Great work on the speech endpoints, they're merged into main now. Hasnae is away until around 20 Dec, so I'd like you to take over a new task: the Multimodal service should call Claude (Anthropic) and Grok (xAI) as well as OpenAI, using FloLabs' own API keys.\n\nWhere to start: services/openai_service.py on main. It reads OPENAI_API_KEY and calls OpenAI. Add Claude and Grok next to it in the same way, each with its own key from an environment variable (for example ANTHROPIC_API_KEY and XAI_API_KEY), and a clear way to choose the provider per request. OpenAI and your speech endpoints must keep working, and any new route stays behind the service key check. Branch from main and open a PR, but please don't merge it, since every push to main deploys.\n\nKeys: never put a key in code, tests, Notion or Discord. I'll share them with you privately.\n\nDone means: one real request through Claude and one through Grok returns an answer, the tests pass, and the PR is ready for my review.\n\nEverything is in the task: [Notion task link]. Can you take it, and tell me a rough date by Friday's meeting?",
+ "sources": ["16 Oct agenda https://app.notion.com/p/3fba15769551817dac06d3ff143b1339: Hasney is adding the APIs for grok, openAI and claude", "IoT agenda 8 Dec https://app.notion.com/p/430a1576955181fdb959dca9e386ed48: Hasnae exams until 20 Dec, paused", "PR 24 merged 2026-12-08 (author Ignatiusdork)", "services/openai_service.py on main c8c7d15: OpenAI only, key from OPENAI_API_KEY (read live 2026-12-08 20:20 UTC run)", "lead in chat 2026-12-08: extend main's services/openai_service.py, not provider-integration-clean"]}
+```
+
+### Task preview (not written; waiting for the lead)
+
+| # | Action | Task | Owner (pick) | Priority | Due | Source |
+|---|---|---|---|---|---|---|
+| 1 | create | Add Claude (Anthropic) and Grok (xAI) to the Multimodal service with FloLabs API keys. Parent: Integrate AI providers. Related: Hasnae task 410a1576 | **A** Ofon / **B** Nehali; Nehali as Assignee if A | none set (suggest Medium) | no date agreed | lead in chat 2026-12-08; 16 Oct agenda line |
+| 2 | update (optional) | Replace gpt-4o-mini-transcribe ... (Hasnae): Status Done to In Progress | unchanged | unchanged | unchanged | its own page: Status In progress, PR not created, demo uses a mock backend |
+
+```json
+{"id": "T-2026-12-08-01", "kind": "new_task",
+ "name": {"text": "Add Claude (Anthropic) and Grok (xAI) to the Multimodal service with FloLabs API keys", "origin": "agent"},
+ "description": {"text": "Extend services/openai_service.py on main so the service can call Claude and Grok as well as OpenAI, with FloLabs keys from environment variables (ANTHROPIC_API_KEY, XAI_API_KEY) and a way to choose the provider per request. Keep OpenAI and the speech endpoints working; new routes stay behind the service key check (PR 27). Branch from main, PR into main, do not merge (every push to main deploys). Never put keys in code, tests, Notion or Discord. Done: one real request each through Claude and Grok returns an answer, tests pass, PR reviewed by the TL. Taken over from Hasnae (away until about 20 Dec). Related: Replace gpt-4o-mini-transcribe task (410a1576).", "origin": "agent"},
+ "owner_candidates": [{"person": "Ofon Ignatius", "notion_user": "user://332d872b-594c-81b6-ad8b-0002f5aae5b7"}, {"person": "Nehali Das", "notion_user": "user://3a8d872b-594c-81ef-87f1-0002c3c23b9b"}],
+ "assignees": [], "priority": null, "due": null, "due_origin": "none",
+ "parent": "https://app.notion.com/p/399a157695518075882cfd9a3b3554e0",
+ "acceptance": "PR into main with Claude and Grok, one live request each, tests pass",
+ "possible_duplicate": null, "confidence": "high", "suspicious": false}
+```
 ```
 
 ## Moses check-in (asked by the lead, 2026-12-08)
