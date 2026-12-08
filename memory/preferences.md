@@ -36,3 +36,8 @@ Edited by the lead, or by the agent through `/remember` (always with approval).
 ## Priorities and style notes
 - Move fast to the next demonstrable milestone; every code task needs proof (PR + test or demo).
 - One accountable Owner per task.
+
+## Agenda page: two fixed sections at the top (asked by the lead 2026-12-08)
+- "What is Multimodal Perception": a short plain-language explanation for new interns. What it is, what the team builds, the final goal and the future vision. Sources: the Notion project pages and docs.
+- "Where we are now": what the product can do today, based only on the code on the main branch of the product repo (features, endpoints, roadmap step, progress), with the main commit it was checked at.
+- After new work is merged into main, propose an update to "Where we are now" (old vs new text) and change it only after the lead approves.
