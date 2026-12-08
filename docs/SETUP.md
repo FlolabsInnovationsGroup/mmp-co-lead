@@ -107,7 +107,7 @@ That's why the app sees only `mmp-co-lead`, the ruleset blocks direct pushes to 
 
 | # | Do | Test |
 |---|---|---|
-| G1 | claude.ai/code → Environments → New: network **Limited**; env vars `COLEAD_MODE=cloud`, `GITHUB_RO_TOKEN=<token C2>` [verify where secrets go] | |
+| G1 | Claude app → environment selector → Add environment `co-lead cloud`: network **Limited**, allowed domain `api.githubcopilot.com`, package managers off. **Variables** (not Secrets): `COLEAD_MODE=cloud` and `GITHUB_RO_TOKEN=<token C2>`. Checked 2026-12-08: a token saved under Secrets did not reach the run (GitHub 401); as a variable it works | Session start shows `GitHub token: present, 93 characters ... -> 200` |
 | G2 | Create the 3 scheduled tasks below on repo `mmp-co-lead` with that environment | Listed under Scheduled |
 | G3 | In each task remove **all connectors except** Notion, FloLabs Zoom meeting archive, Google Drive | Only 3 connectors |
 | G4 | **Run now** on `daily-check` | New commit on `state`: snapshot, brief, run-log line |

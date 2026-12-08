@@ -7,6 +7,7 @@ import os
 import subprocess
 import sys
 import datetime
+import json
 
 STATE_BRANCH = os.environ.get("COLEAD_STATE_BRANCH", "state")
 
@@ -23,12 +24,56 @@ def git(*args, cwd=None):
         return 1, str(exc)
 
 
+GITHUB_MCP_URL = "https://api.githubcopilot.com/mcp/"
+
+
+def token_check():
+    """Describe GITHUB_RO_TOKEN without revealing it, and test it against the GitHub MCP server.
+
+    Prints only presence, length, token type, stray characters and an HTTP status code.
+    The token value itself is never printed or written anywhere.
+    """
+    import urllib.request
+    import urllib.error
+
+    tok = os.environ.get("GITHUB_RO_TOKEN")
+    if tok is None:
+        return "GitHub token: MISSING (GITHUB_RO_TOKEN is not set). GitHub will be no data."
+    if not tok:
+        return "GitHub token: EMPTY (GITHUB_RO_TOKEN is set but blank). GitHub will be no data."
+    kind = ("github_pat" if tok.startswith("github_pat_") else "ghp" if tok.startswith("ghp_")
+            else "unknown type")
+    stray = [name for name, bad in (("spaces", " " in tok), ("tabs or newlines", any(c in tok for c in "\t\r\n")),
+                                    ("quotes", any(c in tok for c in "\"'"))) if bad]
+    parts = ["present", f"{len(tok)} characters", f"type {kind}",
+             ("stray " + ", ".join(stray)) if stray else "no spaces or quotes"]
+    body = (b'{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18",'
+            b'"capabilities":{},"clientInfo":{"name":"co-lead-token-check","version":"1"}}}')
+    req = urllib.request.Request(GITHUB_MCP_URL, data=body, method="POST", headers={
+        "Authorization": "Bearer " + tok, "X-MCP-Readonly": "true", "Content-Type": "application/json",
+        "Accept": "application/json, text/event-stream"})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            result = str(resp.status)
+    except urllib.error.HTTPError as exc:
+        result = str(exc.code)
+    except Exception as exc:  # network blocked, proxy, TLS
+        result = f"failed ({type(exc).__name__})"
+    parts.append(f"test call to GitHub MCP -> {result}")
+    return "GitHub token: " + ", ".join(parts)
+
+
 def main():
     cloud = (os.environ.get("COLEAD_MODE", "").lower() == "cloud"
              or os.environ.get("CLAUDE_CODE_REMOTE", "").lower() == "true")
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     out = [f"[co-lead session start] mode = {'CLOUD (read and draft only)' if cloud else 'LAPTOP'}",
            f"current time: {now} (use this for run-log lines; there is no clock tool)"]
+    try:
+        tok_line = token_check()
+    except Exception as exc:
+        tok_line = f"GitHub token: check failed ({type(exc).__name__})"
+    out.append(tok_line + " (copy this line into the errors field of the run-log line if it is not 200)")
     state = os.path.join(root(), ".state")
     code, remotes = git("remote")
     local_only = code == 0 and not remotes.strip()
@@ -97,6 +142,15 @@ def main():
         with open(log, encoding="utf-8", errors="replace") as fh:
             tail = [l.rstrip() for l in fh.readlines()[-5:]]
         out.append("last run-log lines:\n" + "\n".join(tail))
+
+    # Keep a record the lead can read on the state branch (pushed by the run's end routine).
+    try:
+        logs = os.path.join(state, "logs")
+        if os.path.isdir(logs):
+            with open(os.path.join(logs, "health.jsonl"), "a", encoding="utf-8") as fh:
+                fh.write(json.dumps({"ts": now, "mode": "cloud" if cloud else "laptop", "github_token": tok_line}) + "\n")
+    except Exception:
+        pass
 
     print("\n".join(out))
     return 0
