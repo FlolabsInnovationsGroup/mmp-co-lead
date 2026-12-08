@@ -11,6 +11,7 @@ Edited by the lead, or by the agent through `/remember` (always with approval).
 - Daily brief: ≤ 25 lines, "Needs you" first.
 - Weekly brief: before Thursday 18:00 UTC.
 - Language: English, plain words, tables.
+- Discord drafts: always show the full message text in my reply, ready to copy and paste, one fenced code block per message, with no notes inside the block (asked by the lead 2026-12-08).
 
 ## Thresholds (override reference/flags.md)
 | Flag | Default | Mine |
