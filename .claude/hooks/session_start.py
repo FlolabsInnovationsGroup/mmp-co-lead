@@ -88,7 +88,7 @@ def main():
         code, msg = git("worktree", "add", ".state", STATE_BRANCH)
         out.append("state worktree created" if code == 0 else f"WARNING: could not create .state worktree: {msg[:200]}")
     elif not local_only:
-        code, msg = git("pull", "--ff-only", cwd=state)
+        code, msg = git("pull", "--no-rebase", "origin", STATE_BRANCH, cwd=state)
         if code != 0:
             out.append(f"WARNING: could not update .state: {msg[:200]}")
 
@@ -147,7 +147,8 @@ def main():
     try:
         logs = os.path.join(state, "logs")
         if os.path.isdir(logs):
-            with open(os.path.join(logs, "health.jsonl"), "a", encoding="utf-8") as fh:
+            with open(os.path.join(logs, f"health-{'cloud' if cloud else 'laptop'}.jsonl"), "a",
+                      encoding="utf-8") as fh:
                 fh.write(json.dumps({"ts": now, "mode": "cloud" if cloud else "laptop", "github_token": tok_line}) + "\n")
     except Exception:
         pass
