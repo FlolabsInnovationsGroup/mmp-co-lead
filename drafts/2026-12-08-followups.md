@@ -40,6 +40,27 @@ Drafts only. Nothing has been sent. The lead sends them on Discord after editing
  "sources": ["Arsema's Discord reply, pasted by the lead 2026-12-08", "feat/minicpm-v46-whisper-integration commits 866509a (MiniCPM and Whisper routing, 13 Nov) and 471211e (HTTP integration test, 4 Dec), titles only", "27 Nov fb6bcbf3 @ 00:27:57 Jarvis access blocked", "4 Dec 5884e470 @ 00:24:26 Mani: local models on FloLabs GPUs"]}
 ```
 
+## Provider task hand-over: Claude, Grok, OpenAI with FloLabs keys (asked by the lead, 2026-12-08)
+
+Owner suggestion (assignment.md, top 2):
+1. Ofon Ignatius: merged PR 24 (speech endpoints on the OpenAI API, merged 8 Dec); his speech task is Done; the provider docs on provider-integration-clean already name him for the route agreement (commit 45a0f88). Open load: Deploy the model in the MVP phase (In Progress), token usage (On Hold). Availability: said on 27 Nov he missed meetings for school (fb6bcbf3 @ 00:30:10).
+2. Nehali Das: one open task (Deploy the model in the MVP phase, In Progress); no provider API work on record yet, so better as a pair (Assignee) than the Owner.
+Not suggested: Atankeu, no task or PR on record in this area; Notion user af1d1150 (on Create orchestrator) not confirmed to be him.
+
+```json
+{"to": "Ofon Ignatius", "discord": "TBD", "reason_flag": "NEW_TASK",
+ "text": "Hi Ofon! Great work on the speech endpoints, they are merged into main now. I have a new task for you, if you have room. Hasnae is away until around 20 Dec, so I would like you to take over the AI provider part: the Multimodal service should be able to call Claude (Anthropic), Grok (xAI) and OpenAI using FloLabs' own API keys.\n\nWhere to start: the provider module on the branch provider-integration-clean. services/provider_integration/adapters/openai.py is the pattern, so add an Anthropic adapter and an xAI adapter the same way, plus their config entries. Please branch from provider-integration-clean.\n\nKeys: never put a key in code, tests, Notion or Discord. Read them from environment variables, and I'll share the keys with you privately.\n\nDone means: one real request through Claude and one through Grok returns an answer, the tests pass, and you open a PR for me to review.\n\nCan you take it, and tell me a rough date by Friday's meeting? Branch: https://github.com/FlolabsInnovationsGroup/multi-modal-perception/tree/provider-integration-clean",
+ "sources": ["16 Oct agenda https://app.notion.com/p/3fba15769551817dac06d3ff143b1339: Hasney is adding the APIs for grok, openAI and claude", "IoT agenda 8 Dec https://app.notion.com/p/430a1576955181fdb959dca9e386ed48: Hasnae exams until 20 Dec, paused", "PR 24 merged 2026-12-08 (author Ignatiusdork)", "provider-integration-clean 45a0f88: adapters folder has only openai.py (read live 2026-12-08)"]}
+```
+
+## Moses check-in (asked by the lead, 2026-12-08)
+
+```json
+{"to": "Moses Haggai", "discord": "TBD", "reason_flag": "STALE",
+ "text": "Hi Moses! We missed you at the last few Multimodal Perception meetings. How is your onboarding going? Were you able to clone the repo and run the project on your computer? If anything is blocking you, tell me and I'll help. Note that the repo link in your onboarding task is an old one, this is the right one: https://github.com/FlolabsInnovationsGroup/multi-modal-perception\n\nOur next meeting is this Friday, 11 Dec, at about 18:30 UTC. I'd love to see you there, so we can find you a first task. Onboarding task: https://app.notion.com/p/417a1576955180ecb6bff03f12643a3b",
+ "sources": ["Notion task Moses's Onboarding, In Progress since 2026-11-13, last edited 2026-11-13, repo link points to github.com/FlomadLabsRD (read 2026-12-08)", "13 Nov da6023af @ 00:21:52 first meeting", "20 Nov 1b54211a, 27 Nov fb6bcbf3, 4 Dec 5884e470: name not in the transcript", "Notion user 416d872b-594c-8110-a576-00021e4f3c31"]}
+```
+
 ## Superseded
 
 The earlier Arsema draft about `test_symlinks_are_not_followed` is no longer needed: Automatic checks on PR 21 are green (Actions screenshots from the lead, 2026-12-08). Patch kept for reference:
