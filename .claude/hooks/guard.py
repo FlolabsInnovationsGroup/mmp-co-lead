@@ -29,6 +29,10 @@ SAFE_BUILTINS = {
     "TodoWrite", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet",
     "ExitPlanMode", "EnterPlanMode", "AskUserQuestion",
     "ListMcpResourcesTool", "ReadMcpResourceTool", "ReadMcpResourceDirTool",
+    # A subagent returns its report to the main agent with SubagentHandback, and the main agent
+    # reads finished background work with ReadNotifications. Both stay inside the session.
+    # (Blocking SubagentHandback made every reader subagent end without a report in cloud runs.)
+    "SubagentHandback", "ReadNotifications",
 }
 FILE_WRITE_TOOLS = {"Write", "Edit", "MultiEdit", "NotebookEdit"}
 WEB_TOOLS = {"WebFetch", "WebSearch"}

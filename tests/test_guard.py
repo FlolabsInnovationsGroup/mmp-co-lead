@@ -25,6 +25,10 @@ CASES = [
     ("laptop", f"{N}__notion-create-pages",
      {"c": "https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/3"}, "", "ask"),
     ("laptop", f"{N}__notion-create-pages", {"c": "t"}, "notion-reader", "deny"),
+    ("cloud", "SubagentHandback", {"report": "rows"}, "notion-reader", "allow"),  # reader hands its report back
+    ("cloud", "SubagentHandback", {"report": "rows"}, "repo-tracker", "allow"),
+    ("cloud", "ReadNotifications", {}, "", "allow"),
+    ("cloud", "SendMessage", {"to": "x", "message": "y"}, "", "deny"),  # still blocked
     ("cloud", "mcp__github__pull_request_read", {}, "", "allow"),
     ("cloud", "mcp__github__list_commits", {}, "", "allow"),
     ("cloud", "mcp__github__issue_write", {}, "", "deny"),

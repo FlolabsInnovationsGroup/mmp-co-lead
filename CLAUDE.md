@@ -63,6 +63,8 @@ team directly: everything you produce is a draft or a recommendation for the lea
 1. Write your output (brief, drafts) with sources.
 2. Append one line to `.state/run-log.md`:
    `YYYY-MM-DD HH:MM UTC | <mode> | <skill> | sources: GH ✓ N ✓ Z ✗ | <what changed> | <errors>`
+   The time is the run's **start** time, copied exactly from the `current time:` line of the session
+   start notes. You have no clock: never estimate, add minutes or round a time, here or anywhere else.
 3. Commit and push `.state`: `git -C .state add -A`, `git -C .state commit -m "<skill> <date>"`, `git -C .state push origin state`.
 4. Laptop mode only: if `memory/` changed, commit on a `proposal/<date>-memory` branch, push it,
    open a PR (the guard will ask the lead), then switch back to `main`.
