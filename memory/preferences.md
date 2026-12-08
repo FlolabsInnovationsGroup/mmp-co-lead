@@ -33,6 +33,11 @@ Edited by the lead, or by the agent through `/remember` (always with approval).
 - "Technical Meeting" (pm/technical)
 - "PM Office Meeting" (title confirmed by the lead 2026-12-08). Held on Discord, event link: https://discord.com/events/1201887079433502892/1473753183812583699/1580675471769600000 . It is not in the Zoom archive (checked 2026-12-08), so there is no transcript: report it as "no data", never as "no meeting". Do not put the Discord link in Notion (discord.com is not on the link allowlist).
 
+## Team meeting agenda (asked by the lead 2026-12-08)
+- Use ONE agenda page for the team meeting and keep updating it every week. Never create a new agenda page per week.
+- The page: https://app.notion.com/p/42ca15769551812f8906f6d611f8e96d (Meetings Agendas, first made for 4 Dec 2026). Every agenda update edits this page, with the lead's approval as for any Notion write.
+- In every table, the Owner column lists the names of ALL people on the task (Owner and every assignee), never a count such as "9 assignees" or "+ 1 unknown". A person not matched in memory/team.md is shown by their Notion display name.
+
 ## Priorities and style notes
 - Move fast to the next demonstrable milestone; every code task needs proof (PR + test or demo).
 - One accountable Owner per task.
