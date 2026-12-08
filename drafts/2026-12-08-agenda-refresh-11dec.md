@@ -1,6 +1,6 @@
 # Agenda refresh for Friday 11 Dec 2026: proposal
 
-Status: waiting for the lead's approval. Nothing written to Notion.
+Status: approved by the lead ("Yes, write all 8") and written to Notion on 2026-12-08, no warnings.
 Page: https://app.notion.com/p/42ca15769551812f8906f6d611f8e96d (the single weekly agenda)
 Sources (all read live 2026-12-08): 4 Dec transcript 5884e470 (full, no Zoom summary); Notion Tasks (16 tasks + query for new or edited team tasks since 4 Dec); GitHub branches, commits and PRs since 4 Dec.
 Sections 0 and 0.1, the table structure, sections 4 (rules) and 5 stay. Only the changes below.
