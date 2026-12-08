@@ -32,6 +32,14 @@ Drafts only. Nothing has been sent. The lead sends them on Discord after editing
  "sources": ["Notion task Build Backend Service for Mini-CPM on Jarvis GPU, In Progress, last edited 2026-10-02 (read 2026-12-08)", "27 Nov fb6bcbf3 @ 00:27:57 and @ 00:39:48", "memory/followups.json F-0001 (16 Oct: show endpoint, health check, one request)", "4 Dec 5884e470: MiniCPM status not discussed"]}
 ```
 
+## Reply to Arsema on MiniCPM hosting (asked by the lead, 2026-12-08)
+
+```json
+{"to": "Arsema Mandefro Zegeye", "discord": "TBD", "reason_flag": "BLOCKER_REPLY",
+ "text": "Thanks Arsema, good points. I don't think we need a new architecture: the API can stay on our EC2 and call MiniCPM over HTTP wherever it runs. Hasnae's branch feat/minicpm-v46-whisper-integration already routes to MiniCPM that way. Two steps for now: 1) let's get Jarvis access back, since it's already set up, and 2) meanwhile build and test the integration against a small quantized MiniCPM running locally or a pay-per-use GPU, so we're not blocked. Let's decide on paid GPU hosting in Friday's meeting once we have cost numbers.",
+ "sources": ["Arsema's Discord reply, pasted by the lead 2026-12-08", "feat/minicpm-v46-whisper-integration commits 866509a (MiniCPM and Whisper routing, 13 Nov) and 471211e (HTTP integration test, 4 Dec), titles only", "27 Nov fb6bcbf3 @ 00:27:57 Jarvis access blocked", "4 Dec 5884e470 @ 00:24:26 Mani: local models on FloLabs GPUs"]}
+```
+
 ## Superseded
 
 The earlier Arsema draft about `test_symlinks_are_not_followed` is no longer needed: Automatic checks on PR 21 are green (Actions screenshots from the lead, 2026-12-08). Patch kept for reference:
