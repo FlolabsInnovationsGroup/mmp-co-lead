@@ -36,6 +36,9 @@ Aliases ASH, Manny and Mohamed, and the Atankeu and Amir matches, confirmed by t
 | Amir | amir titi | TBD | TBD | TBD |
 | Mohamad Kabalan | kabalan | TBD | TBD | TBD |
 | Salih Furkan Erik | | `user://ef9cb453-a68c-47ca-bfa1-59fc01ffd5ea` | TBD | TBD | 
+| mattaganesh (full name TBD) | Ganesh | `user://401d872b-594c-8149-916c-000220cc8228` | TBD | TBD |
+
+mattaganesh added 2026-12-08: the lead confirmed that "Ganesh" in the 4 Dec meeting is the Notion user mattaganesh.
 
 Not on the roster tab but assigned to team tasks: Salih Furkan Erik. Ask the lead whether this person is still on the team.
 
@@ -88,6 +91,10 @@ Format per person (fill over time):
 
 ### Nitish Rana
 - Roster: Member · Activity: Active (sheet) · onboarding in progress (Notion, 16 Oct)
+
+### mattaganesh (Ganesh)
+- Roster: not checked in the sheet yet · New member, joined the 4 Dec 2026 meeting (pm/multi-modal-perception 2026-12-04 @ 00:03:43)
+- Current focus (Notion, 2026-12-08): onboarding, https://app.notion.com/p/430a15769551819f9daae6cff7eb3117
 
 ### Lucas Pedro Manuel
 - Roster: Member · Activity: **Paused** (sheet). Do not suggest as owner until Active.
