@@ -28,6 +28,11 @@ Edited by the lead, or by the agent through `/remember` (always with approval).
 | Flag | Item | Dismissed on | Reason |
 |---|---|---|---|
 
+## Where to find meeting transcripts (asked by the lead 2026-12-10)
+- Always use the `zoom-meeting-connector-R2` connector (the FloLabs Zoom meeting archive) for meetings, summaries and transcripts. Team transcripts are sent there.
+- Do not use the Zoom app connectors for this ("Zoom for Claude" or the Zoom plugin), and do not fall back to them: if the R2 connector fails, report meetings as "no data".
+- For the team meeting: `list_meetings` with `account: "pm"` and `team: "multi-modal-perception"`, then the summary or transcript of the meeting found (checked 2026-12-10: works, newest meeting 2026-12-04).
+
 ## Meetings in scope
 - "Multi-modal perception team meeting" (pm/multi-modal-perception)
 - "Technical Meeting" (pm/technical)
