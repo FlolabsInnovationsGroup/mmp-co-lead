@@ -80,6 +80,20 @@ Not suggested: Atankeu, no task or PR on record in this area; Notion user af1d11
  "sources": ["Notion task Moses's Onboarding, In Progress since 2026-11-13, last edited 2026-11-13, repo link points to github.com/FlomadLabsRD (read 2026-12-08)", "13 Nov da6023af @ 00:21:52 first meeting", "20 Nov 1b54211a, 27 Nov fb6bcbf3, 4 Dec 5884e470: name not in the transcript", "Notion user 416d872b-594c-8110-a576-00021e4f3c31"]}
 ```
 
+## PR 21 fix for Arsema (asked by the lead, 2026-12-09; replaces the PR 21 part of the first draft in this file)
+
+Facts (read live 2026-12-09): head 0819679, last commit by Mani 2026-12-08 12:19 UTC, Mani's approval (12:10 UTC) dismissed by it. Checks: Automatic checks success, Claude AI review failure. Merge block = missing approval. Branch rules not readable by the agent.
+
+Change in `.github/workflows/pr-gate.yml`, step "Run Claude PR review" (untested):
+- under `with:` add `github_token: ${{ github.token }}`
+- top of `prompt:` add `REPO: ${{ github.repository }}` and `PR NUMBER: ${{ github.event.pull_request.number }}`, and tell Claude to post the briefing with gh pr comment
+- `claude_args:` becomes
+  `--max-turns 40`
+  `--allowedTools "Read,Glob,Grep,mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*)"`
+  `--disallowedTools "Edit,Write,NotebookEdit,MultiEdit,Agent,Task,WebFetch,WebSearch"`
+
+Sources: pr-gate.yml at 0819679; anthropics/claude-code-action v1 action.yml (github_token input, env fallback for ANTHROPIC_API_KEY); OIDC error log from the lead 2026-12-08; cloud task "Multi-Modal Perception PR Review" (trig_01QpAHSaBjmAq3sBbbtaCQkz): enabled, changed 2026-12-09 19:08 UTC, last run 2026-11-22, next 2026-12-10 05:45 UTC.
+
 ## Superseded
 
 The earlier Arsema draft about `test_symlinks_are_not_followed` is no longer needed: Automatic checks on PR 21 are green (Actions screenshots from the lead, 2026-12-08). Patch kept for reference:
