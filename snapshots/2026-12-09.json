@@ -1,0 +1,23 @@
+{"date":"2026-12-09","sources":{"github":"ok","notion":"ok (edited-since-4-Dec query only; full open-task list not re-read)","zoom":"ok"},
+"prs":[
+{"n":26,"title":"Aws auth","author":"arsema-mz","state":"open","opened":"2026-12-07","updated":"2026-12-07"},
+{"n":21,"title":"Add automated Claude PR review gate for main","author":"arsema-mz","state":"open","updated":"2026-12-08"},
+{"n":20,"title":"Add security-scan workflow","author":"mohamed-elrokapy","state":"open","updated":"2026-11-17"},
+{"n":10,"title":"Add Prompt Enhancement Layer (PEL) with Groq LLM integration","author":"salihfurkaan","state":"open","updated":"2026-11-17"},
+{"n":25,"title":"Aws deployment","state":"merged","merged":"2026-12-08T12:07Z"},
+{"n":24,"title":"Add speech transcription and synthesis endpoints","author":"Ignatiusdork","state":"merged","merged":"2026-12-08T12:41Z"},
+{"n":27,"title":"Fix/service key guard","author":"manibasiir-ux","state":"merged","merged":"2026-12-08T16:29Z"}],
+"tasks_changed_since_2026-12-04T18:00Z":[
+{"name":"Add Claude (Anthropic) and Grok (xAI) to the Multimodal service with FloLabs API keys","status":"Not Started","owner":"Ofon Ignatius","edited":"2026-12-08T20:31Z"},
+{"name":"Ganesh Onboarding","status":"Done","owner":"Matta Ganesh","edited":"2026-12-08T19:20Z"},
+{"name":"Add /transcribe and /synthesize speech endpoints to the Multimodal service","status":"Done","owner":null,"edited":"2026-12-08T18:56Z","pr":"PR #24 merged 2026-12-08 (matched by title)"},
+{"name":"Detect and remove malicious code and folders from important branches","status":"Done","owner":null,"edited":"2026-12-08T18:55Z"},
+{"name":"Set up GitHub pipeline to automatically deploy","status":"Done","owner":null,"edited":"2026-12-08T18:52Z","pr":"PR #25 merged 2026-12-08 (matched by title, unverified)"},
+{"name":"Replace gpt-4o-mini-transcribe and add the best multimodal models","status":"Done","owner":null,"edited":"2026-12-04T18:05Z","pr":"none matched"}],
+"flags":[
+{"type":"PR_WAITING_ON_LEAD","item":"PR #26 Aws auth","evidence":["open since 2026-12-07"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #21, #20, #10","evidence":["open; last updates 2026-12-08, 2026-11-17, 2026-11-17"]},
+{"type":"PROMISE_NOT_TASKED","item":"4 Dec meeting unprocessed","evidence":["pm/multi-modal-perception/2026/2026-12-04_1833utc_multi-modal-perception-team-meeting_5884e470"]},
+{"type":"DONE_WITHOUT_CODE","item":"Replace gpt-4o-mini-transcribe... (unverified)","evidence":["Done 2026-12-04, no matching merged PR"]},
+{"type":"NO_OWNER","item":"4 tasks set Done on 2026-12-08 have empty Owner","evidence":["see tasks list"]}],
+"suspicious":[]}
