@@ -1,0 +1,18 @@
+{"date":"2026-12-10","sources":{"github":"ok","notion":"ok (edited-since-9-Dec query only; full open-task list not re-read)","zoom":"not used"},
+"prs":[
+{"n":28,"title":"Add FloRouter (AI router) and FloBench (benchmark)","author":"Ahsan-Yasin","state":"open","opened":"2026-12-09T19:08Z","updated":"2026-12-09T19:08Z"},
+{"n":26,"title":"Aws auth","author":"arsema-mz","state":"open","opened":"2026-12-07T17:14Z","updated":"2026-12-07T17:14Z"},
+{"n":21,"title":"Add automated Claude PR review gate for main","author":"arsema-mz","state":"open","opened":"2026-11-17","updated":"2026-12-09T21:20Z"},
+{"n":10,"title":"Add Prompt Enhancement Layer (PEL) with Groq LLM integration","author":"salihfurkaan","state":"open","opened":"2026-06-03","updated":"2026-11-17"},
+{"n":20,"title":"Add security-scan workflow (PolinRider protection)","author":"mohamed-elrokapy","state":"merged","merged":"2026-12-09T19:54Z"}],
+"main_head":"2cb539c (merge of PR #20, 2026-12-09T19:54Z)",
+"tasks_changed_since_2026-12-09":[
+{"name":"Add Claude (Anthropic) and Grok (xAI) to the Multimodal service with FloLabs API keys","status":"Not Started","owner":"Ofon Ignatius (user://332d872b...)","assignees":2,"edited":"2026-12-09T05:48Z"}],
+"flags":[
+{"type":"PR_WAITING_ON_LEAD","item":"PR #26 Aws auth","evidence":["open since 2026-12-07T17:14Z, about 2.5 days; review state not read: unverified"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #10 PEL","evidence":["open since 2026-06-03, last update 2026-11-17"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #21 review gate","evidence":["open since 2026-11-17, updated 2026-12-09T21:20Z; review state not read"]},
+{"type":"PROMISE_NOT_TASKED","item":"4 Dec meeting still unprocessed","evidence":["pm/multi-modal-perception/2026/2026-12-04_1833utc_multi-modal-perception-team-meeting_5884e470"]},
+{"type":"DONE_WITHOUT_CODE","item":"Replace gpt-4o-mini-transcribe... (unverified)","evidence":["from snapshot 2026-12-09"]},
+{"type":"NO_OWNER","item":"4 tasks Done on 2026-12-08 with empty Owner","evidence":["from snapshot 2026-12-09"]}],
+"suspicious":[]}
