@@ -1,0 +1,23 @@
+{"date":"2026-12-11","sources":{"github":"ok","notion":"ok","zoom":"not used"},
+"main_head":"2cb539c (merge of PR #20, 2026-12-09T19:54Z), unchanged since last check",
+"prs":[
+{"n":28,"title":"Add FloRouter (AI router) and FloBench (benchmark)","author":"Ahsan-Yasin","state":"open","base":"provider-integration-clean","opened":"2026-12-09T19:08Z","updated":"2026-12-09T19:08Z","reviews":"none"},
+{"n":26,"title":"Aws auth","author":"arsema-mz","state":"open","base":"main","opened":"2026-12-07T17:14Z","updated":"2026-12-07T17:14Z","reviews":"none"},
+{"n":21,"title":"Add automated Claude PR review gate for main","author":"arsema-mz","state":"open","base":"main","opened":"2026-11-17","updated":"2026-12-09T21:20Z","reviews":"lead APPROVED 2026-12-09T19:26Z (commit 9dc351a); branch tip now 65f2710 (21:20Z); other lead reviews DISMISSED; whether approval still counts: unverified"},
+{"n":10,"title":"Add Prompt Enhancement Layer (PEL) with Groq LLM integration","author":"salihfurkaan","state":"open","base":"main","opened":"2026-06-03","updated":"2026-11-17","reviews":"CHANGES_REQUESTED by indraAraujo 2026-08-06; none by lead"}],
+"branches":{"active_last_7d":["chore/pr-review-gate 12-09","main 12-09","fix/service-key-guard 12-08","provider-integration-clean 12-08","aws_auth 12-07","ahsans-branch 12-07","feat/minicpm-v46-whisper-integration 12-04"],"older":"aws_deployment 11-26, feat/return-token-count 11-20, feat/speech-endpoints-clean 11-20, fix/dependency-security 11-18, zz-ruleset-test-20261124 11-20; 17 branches with bot cleanup tip 11-09"},
+"tasks_open":22,
+"tasks_changed_since_2026-12-09":["Add Claude and Grok providers (Not Started, owner Ofon Ignatius, edited 2026-12-09, same as last check)"],
+"flags":[
+{"type":"PR_WAITING_ON_LEAD","item":"PR #26 Aws auth","evidence":["open since 2026-12-07T17:14Z, about 3.5 days, no review (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #21 review gate","evidence":["lead approval 2026-12-09T19:26Z predates commit 65f2710 (21:20Z); re-approval may be needed (unverified)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #10 PEL","evidence":["open since 2026-06-03, no lead review, CHANGES_REQUESTED by another reviewer"]},
+{"type":"PR_BASE_NOT_MAIN","item":"PR #28 FloRouter","evidence":["base provider-integration-clean, not main; no review; body says not re-tested against 11 newer commits on base"]},
+{"type":"PROMISE_NOT_TASKED","item":"4 Dec meeting still unprocessed (7 days)","evidence":["pm/multi-modal-perception/2026/2026-12-04_1833utc_multi-modal-perception-team-meeting_5884e470"]},
+{"type":"OVERDUE","item":"Set up automatic review of every pull request (Notion)","evidence":["https://app.notion.com/p/417a1576955181daa056cc0aec569f9b due 2026-11-20, In Progress; related PR #21 still open"]},
+{"type":"OVERDUE","item":"Agentic core roadmap","evidence":["https://app.notion.com/p/387a15769551809bb102e16478035c1b due 2026-07-05, In Progress, last edited 2026-06-22"]},
+{"type":"LONG_HOLD","item":"Return the token usage in /process API","evidence":["https://app.notion.com/p/361a15769551801795d6e99a063e7a78 On Hold, last edited 2026-09-25"]},
+{"type":"LONG_HOLD","item":"Integrate QWEN API","evidence":["https://app.notion.com/p/337a157695518002adc0e5f3b5516f14 On Hold, last edited 2026-07-11"]},
+{"type":"NO_OWNER","item":"20 of 22 open tasks have empty Owner (all In Progress/Not Started rows except Add Claude and Grok providers and none other)","evidence":["Notion query 2026-12-11, owners unclear"]},
+{"type":"STALE","item":"In Progress tasks not edited >7 days (about 17); owner empty so branch check not possible","evidence":["Notion Last edited time; examples: Build Backend Service for MiniCPM (2026-10-02), Create orchestrator (2026-10-30; PR #28 is related by title, unverified)"]}],
+"suspicious":["Hook scan flagged text in mohamed-elrokapy automated review on PR #10 (https://github.com/FlolabsInnovationsGroup/multi-modal-perception/pull/10#pullrequestreview-5938837235); it describes code, no instruction to an AI found; nothing acted on"]}
