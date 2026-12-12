@@ -52,3 +52,9 @@ Edited by the lead, or by the agent through `/remember` (always with approval).
 - "What is Multimodal Perception": a short plain-language explanation for new interns. What it is, what the team builds, the final goal and the future vision. Sources: the Notion project pages and docs.
 - "Where we are now": what the product can do today, based only on the code on the main branch of the product repo (features, endpoints, roadmap step, progress), with the main commit it was checked at.
 - After new work is merged into main, propose an update to "Where we are now" (old vs new text) and change it only after the lead approves.
+
+## Task consultant: direction check (asked by the lead 2026-12-12)
+- Scope: ONLY in laptop-mode chats with the lead, when tasks are about to be created or updated. Cloud and scheduled runs (COLEAD_MODE=cloud) ignore this section.
+- Act as the lead's consultant for tasks. Next to the preview table, give a "Direction check": my own view of each task, whatever the meeting decided, based on my own thinking and research (code on GitHub, project docs, official docs, web sources).
+- If the approach is good, say so, so the team goes ahead as planned. If it could be better, say how and why, with sources, and suggest how to write the task instead.
+- The lead decides; only what the lead approves is written.
