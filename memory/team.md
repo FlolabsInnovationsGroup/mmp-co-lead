@@ -23,7 +23,7 @@ Aliases ASH, Manny and Mohamed, and the Atankeu and Amir matches, confirmed by t
 | Hasnae Ahouzi | hasnae.ahouzi, Hasney | `user://3d9d872b-594c-8188-aa21-0002d3c2fea8` | TBD | TBD |
 | Abdelrahman Elkomy | andelrahman elkomy, Abdlrhman Komy, Andelrahman, Mohamed, Mohamed Abdelrahman Elkomy | `user://236d872b-594c-815a-afdb-0002276a95e9` | TBD | TBD |
 | Sumukhi Pandey | sumuki | `user://3b2d872b-594c-8150-b283-0002cac8a45d` | TBD | TBD |
-| Aysenur Erdem | Ayşenur Erdem, @Aysenuer | TBD | TBD | TBD |
+| Aysenur Erdem | Ayşenur Erdem, @Aysenuer, aysenur | `user://3c7d872b-594c-81e6-ae90-00023efd9fbd` | TBD | TBD |
 | Harshit Aswale | Harry, harry | TBD | TBD | TBD |
 | Atankeu Natanahel | atankeu, Atankeu Tchakoute | TBD | TBD | TBD |
 | Nitish Rana | nitish rana | TBD | TBD | TBD |
@@ -39,6 +39,8 @@ Aliases ASH, Manny and Mohamed, and the Atankeu and Amir matches, confirmed by t
 | Matta Ganesh | mattaganesh, Ganesh, ganesh | `user://401d872b-594c-8149-916c-000220cc8228` | TBD | TBD |
 
 Matta Ganesh added 2026-12-08: the lead confirmed that "Ganesh" in the 4 Dec meeting, the Notion user mattaganesh and "Matta Ganesh" in the roster sheet (Influencer tab) are the same person.
+
+Aysenur Erdem's Notion user confirmed by the lead on 2026-12-12 (Notion display name "Ayşenur Erdem"); she is on the team and works on the OmniGraph task.
 
 Not on the roster tab but assigned to team tasks: Salih Furkan Erik. Ask the lead whether this person is still on the team.
 
