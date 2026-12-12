@@ -1,6 +1,7 @@
 # Run log
 
 One line per run. Newest at the bottom.
+2026-12-12 06:04 UTC | cloud | post-meeting | sources: GH – N ✓ Z ✓ | draft 2026-12-12-meeting.md written from 4 Dec and 11 Dec meetings: 4 draft tasks, 4 task updates, 3 proposed decisions; 4 Dec was unprocessed | technical team returned no meetings (no data); 27 Nov meeting not read; 4 Dec security items flagged (role change, one-time code read aloud)
 `YYYY-MM-DD HH:MM UTC | mode | skill | sources | what changed | errors`
 
 2026-12-01 00:00 UTC | setup | none | - | state branch created | -
