@@ -46,6 +46,7 @@ Edited by the lead, or by the agent through `/remember` (always with approval).
 ## Priorities and style notes
 - Move fast to the next demonstrable milestone; every code task needs proof (PR + test or demo).
 - One accountable Owner per task.
+- Always fill the Assignees column too (asked by the lead 2026-12-12): every task I create or update lists the Owner in Assignees as well, plus every other person working on it. Never leave Assignees empty when an Owner is set. Show the Assignees in the preview table next to the Owner.
 
 ## Agenda page: two fixed sections at the top (asked by the lead 2026-12-08)
 - "What is Multimodal Perception": a short plain-language explanation for new interns. What it is, what the team builds, the final goal and the future vision. Sources: the Notion project pages and docs.
