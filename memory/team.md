@@ -30,7 +30,7 @@ Aliases ASH, Manny and Mohamed, and the Atankeu and Amir matches, confirmed by t
 | Machi | machi | TBD | TBD | TBD |
 | Zijun Zhou | jacky | TBD | TBD | TBD |
 | Jensen Joseph | | TBD | TBD | TBD |
-| Jack LaMaina | | TBD | TBD | TBD |
+| Jack LaMaina | | `user://3fbd872b-594c-810d-afe5-0002102f8b97` | TBD | TBD |
 | Devu Kaushik | | TBD | TBD | TBD |
 | Moses Haggai | | TBD | TBD | TBD |
 | Amir | amir titi | TBD | TBD | TBD |
