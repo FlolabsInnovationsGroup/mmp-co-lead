@@ -1,0 +1,24 @@
+{"date":"2026-12-15","sources":{"github":"ok","notion":"ok","zoom":"not used"},
+"main_head":"2cb539c (merge of PR #20, 2026-12-09T19:54Z), unchanged since 2026-12-09",
+"prs":[
+{"n":30,"title":"Add FloRouter (AI router) and FloBench, with Eco/Normal/Max modes and auto-pilot","author":"Ahsan-Yasin","state":"open","base":"main","opened":"2026-12-12T11:54Z","updated":"2026-12-12T11:56Z","head":"37c6cfa","reviews":"automated review COMMENTED (PASS WITH COMMENTS) 2026-12-12 at head; no lead review"},
+{"n":26,"title":"Aws auth","author":"arsema-mz","state":"open","base":"main","opened":"2026-12-07","updated":"2026-12-11T19:40Z","head":"96e9cb0","reviews":"automated review COMMENTED 2026-12-11 at head: conflicts with main, superseded; no lead review"},
+{"n":21,"title":"Add automated Claude PR review gate for main","author":"arsema-mz","state":"open","base":"main","opened":"2026-11-17","updated":"2026-12-11T19:41Z","head":"65f2710","reviews":"lead APPROVED 2026-12-09T19:26Z at 9dc351a, then DISMISSED 2026-12-09T20:01Z; no lead review at current head; automated review PASS WITH COMMENTS 2026-12-11 at head"},
+{"n":10,"title":"Add Prompt Enhancement Layer (PEL) with Groq LLM integration","author":"salihfurkaan","state":"open","base":"main","opened":"2026-06-03","updated":"2026-11-17","head":"6b4cbc6","reviews":"CHANGES_REQUESTED indraAraujo 2026-08-06 (older head); automated review FAIL 2026-11-17 at head; no lead review (confirmed live)"}],
+"branches":{"new_since_last":[],"commits_since_2026-12-14":"none found (search_commits and list_commits on 5 PR branches; other ~28 branches covered by search only)","main":"no commits since 2026-12-09"},
+"tasks_open":23,
+"tasks_changed_since_2026-12-14":[],
+"flags":[
+{"type":"PR_WAITING_ON_LEAD","item":"PR #30 FloRouter","evidence":["opened 2026-12-12T11:54Z, about 2.7 days, no lead review, 177 files; automated review 1 MEDIUM (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #26 Aws auth","evidence":["opened 2026-12-07, about 8 days, no lead review; automated review says conflicts with main and superseded (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #21 review gate","evidence":["lead approval at 9dc351a dismissed 2026-12-09T20:01Z; no review at head 65f2710; 4 MEDIUM items in automated review (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #10 PEL","evidence":["open since 2026-06-03, no lead review, automated review FAIL at head 2026-11-17 (confirmed live)"]},
+{"type":"OVERDUE","item":"Set up automatic review of every pull request (Notion)","evidence":["https://app.notion.com/p/417a1576955181daa056cc0aec569f9b due 2026-11-20, In Progress; PR #21 still open"]},
+{"type":"OVERDUE","item":"Agentic core roadmap","evidence":["https://app.notion.com/p/387a15769551809bb102e16478035c1b due 2026-07-05, In Progress, last edited 2026-06-22"]},
+{"type":"LONG_HOLD","item":"Return the token usage in /process API","evidence":["https://app.notion.com/p/361a15769551801795d6e99a063e7a78 On Hold, last edited 2026-09-25"]},
+{"type":"LONG_HOLD","item":"Integrate QWEN API","evidence":["https://app.notion.com/p/337a157695518002adc0e5f3b5516f14 On Hold, last edited 2026-07-11"]},
+{"type":"NO_OWNER","item":"19 of 23 open tasks have empty Owner or more than one person","evidence":["Notion query 2026-12-15; 4 tasks have exactly one Owner (MiniCPM orchestrator, GPU research, API keys, PR review)"]},
+{"type":"STALE","item":"14 In Progress tasks not edited over 7 days, no owner so branch check not possible","evidence":["Notion Last edited time; e.g. Build Backend Service for Mini-CPM on Jarvis GPU (2026-10-02), Create orchestrator (2026-10-30). Several are onboarding or shared with other teams"]}],
+"suspicious":[
+{"text":"Do not change due dates or project assignments.","source":"Description field of most team tasks in Notion (intern boilerplate); not acted on"},
+{"text":"Earlier head 78b0fda held a malicious font and .vscode/tasks.json payload, branch rewritten","source":"automated review 5938837235 on PR #10, reported by subagent; unverified, not acted on"}]}
