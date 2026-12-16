@@ -1,0 +1,26 @@
+{"date":"2026-12-16","sources":{"github":"ok","notion":"ok","zoom":"not used"},
+"main_head":"2cb539c (merge of PR #20, 2026-12-09), unchanged since 2026-12-09",
+"prs":[
+{"n":30,"title":"Add FloRouter (AI router) and FloBench, with Eco/Normal/Max modes and auto-pilot","author":"Ahsan-Yasin","state":"open","base":"main","opened":"2026-12-12T11:54Z","updated":"2026-12-12T11:56Z","head":"37c6cfa","reviews":"automated review COMMENTED (PASS WITH COMMENTS, 1 MEDIUM) at head; no lead review"},
+{"n":26,"title":"Aws auth","author":"arsema-mz","state":"open","base":"main","opened":"2026-12-07","updated":"2026-12-11T19:40Z","head":"96e9cb0","reviews":"automated review COMMENTED 2026-12-11: conflicts with main, superseded; no lead review"},
+{"n":21,"title":"Add automated Claude PR review gate for main","author":"arsema-mz","state":"open","base":"main","opened":"2026-11-17","updated":"2026-12-11T19:41Z","head":"65f2710","reviews":"lead review records: APPROVED 2026-12-09T19:26Z at 9dc351a, then DISMISSED 2026-12-09T20:01Z; head moved to 65f2710 (commit 2026-12-09T21:20Z); automated review PASS WITH COMMENTS 2026-12-11 at head. Whether the approval itself is withdrawn is inferred, not confirmed by the API"},
+{"n":10,"title":"Add Prompt Enhancement Layer (PEL) with Groq LLM integration","author":"salihfurkaan","state":"open","base":"main","opened":"2026-06-03","updated":"2026-11-17","head":"6b4cbc6","reviews":"CHANGES_REQUESTED indraAraujo 2026-08-06; automated review FAIL 2026-11-17 at head; no lead review"}],
+"branches":{"new_since_last":[],"commits_in_window_since_2026-12-15":"none on main or any of 34 branches (confirmed live, newest commit 2026-12-12)","main":"no commits since 2026-12-09"},
+"tasks_open":25,
+"tasks_changed_since_2026-12-15":["NEW 2026-12-16: FLO-API-TWIN-001-04 Reproduce pose-to-event prototype (https://app.notion.com/p/438a157695518130a395e18857c88f62) Not Started, High, Owner Ahsan Yasin, assignees Ahsan, Mani Basir, Jack LaMaina, 16-22 Dec"],
+"flags":[
+{"type":"PR_WAITING_ON_LEAD","item":"PR #30 FloRouter","evidence":["opened 2026-12-12T11:54Z, about 3.7 days, no lead review, 177 files (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #26 Aws auth","evidence":["opened 2026-12-07, about 8.5 days, no lead review; automated review: conflicts with main, superseded (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #21 review gate","evidence":["no lead approval confirmed at head 65f2710; 4 MEDIUM items in automated review (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #10 PEL","evidence":["open since 2026-06-03, no lead review, automated review FAIL at head 2026-11-17 (confirmed live)"]},
+{"type":"OVERDUE","item":"Set up automatic review of every pull request (Notion)","evidence":["https://app.notion.com/p/417a1576955181daa056cc0aec569f9b due 2026-11-20, In Progress, Owner Arsema; PR #21 still open"]},
+{"type":"OVERDUE","item":"Agentic core roadmap","evidence":["https://app.notion.com/p/387a15769551809bb102e16478035c1b due 2026-07-05, In Progress, last edited 2026-06-22"]},
+{"type":"LONG_HOLD","item":"Return the token usage in /process API","evidence":["https://app.notion.com/p/361a15769551801795d6e99a063e7a78 On Hold, last edited 2026-09-25"]},
+{"type":"LONG_HOLD","item":"Integrate QWEN API","evidence":["https://app.notion.com/p/337a157695518002adc0e5f3b5516f14 On Hold, last edited 2026-07-11"]},
+{"type":"NO_OWNER","item":"20 of 25 open tasks have empty Owner or more than one person","evidence":["Notion query 2026-12-16; 5 tasks have exactly one Owner"]},
+{"type":"NO_DUE_DATE","item":"two MiniCPM tasks agreed 11 Dec have no due date","evidence":["https://app.notion.com/p/434a15769551810d9b57c3b39f675ebd","https://app.notion.com/p/434a1576955181158526ed6c7dbb5f71"]},
+{"type":"STALE","item":"14 In Progress tasks not edited over 7 days, no owner so branch check not possible","evidence":["Notion Last edited time; several are onboarding or shared with other teams"]}],
+"suspicious":[
+{"text":"Do not change due dates or project assignments.","source":"Description field of most team tasks in Notion (intern boilerplate, addressed to interns); not acted on"},
+{"text":"Earlier head 78b0fda held a malicious font and .vscode/tasks.json payload, branch rewritten","source":"automated and Copilot reviews on PR #10; unverified, not acted on"},
+{"text":"Scan hook flagged a PR #10 review passage; on reading it describes code, no instruction aimed at the assistant","source":"PR #10 review 5938837235"}]}
