@@ -1,0 +1,27 @@
+{"date":"2026-12-18","sources":{"github":"ok","notion":"ok","zoom":"ok"},
+"main_head":"2cb539c (merge of PR #20, 2026-12-09), unchanged since 2026-12-09",
+"prs":[
+{"n":30,"title":"Add FloRouter (AI router) and FloBench, with Eco/Normal/Max modes and auto-pilot","author":"Ahsan-Yasin","state":"open","opened":"2026-12-12","head":"37c6cfa","reviews":"automated PASS WITH COMMENTS; no lead review","ci":"scan success"},
+{"n":26,"title":"Aws auth","author":"arsema-mz","state":"open","opened":"2026-12-07","head":"96e9cb0","reviews":"automated: conflicts with main, superseded; no lead review","ci":"none"},
+{"n":21,"title":"Add automated Claude PR review gate for main","author":"arsema-mz","state":"open","opened":"2026-11-17","head":"65f2710","reviews":"lead APPROVED 2026-12-09 19:26 at 9dc351a, then DISMISSED record 20:01; no approval shown at head; automated PASS WITH COMMENTS 2026-12-11","ci":"Claude AI review FAILURE 2026-12-10; Automatic checks and scan success"},
+{"n":10,"title":"Add Prompt Enhancement Layer (PEL) with Groq LLM integration","author":"salihfurkaan","state":"open","opened":"2026-06-03","head":"6b4cbc6","reviews":"CHANGES_REQUESTED 2026-08-06; automated FAIL 2026-11-17; no lead review","ci":"none"}],
+"branches":{"commits_in_window":"none on main or on 13 branches checked; 21 of 34 branches not checked (no data); newest commit 2026-12-12","main":"no commits since 2026-12-09"},
+"meetings":"Zoom list_meetings pm/multi-modal-perception: newest 2026-12-11 (already processed in weekly-prep); none since",
+"tasks_open":24,
+"tasks_open_note":"16 In Progress, 6 Not Started, 2 On Hold; same as 2026-12-17; no task edited since 2026-12-16; none Done since 2026-12-17",
+"flags":[
+{"type":"PR_WAITING_ON_LEAD","item":"PR #30 FloRouter","evidence":["opened 2026-12-12, about 5.7 days, no lead review (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #26 Aws auth","evidence":["opened 2026-12-07, about 10.5 days, conflicting and superseded per automated review (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #21 review gate","evidence":["no lead approval shown at head 65f2710; Claude AI review check failed 2026-12-10; verify in PR UI"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #10 PEL","evidence":["open since 2026-06-03, no lead review, automated FAIL"]},
+{"type":"OVERDUE","item":"Set up automatic review of every pull request","evidence":["https://app.notion.com/p/417a1576955181daa056cc0aec569f9b due 2026-11-20, In Progress, Owner Arsema"]},
+{"type":"OVERDUE","item":"Agentic core roadmap","evidence":["https://app.notion.com/p/387a15769551809bb102e16478035c1b due 2026-07-05, edited 2026-06-22"]},
+{"type":"LONG_HOLD","item":"Return the token usage in /process API","evidence":["https://app.notion.com/p/361a15769551801795d6e99a063e7a78 On Hold, edited 2026-09-25"]},
+{"type":"LONG_HOLD","item":"Integrate QWEN API","evidence":["https://app.notion.com/p/337a157695518002adc0e5f3b5516f14 On Hold, edited 2026-07-11"]},
+{"type":"NO_OWNER","item":"19 of 24 open tasks have no Owner","evidence":["Notion query 2026-12-18; 5 tasks have one Owner"]},
+{"type":"NO_DUE_DATE","item":"two MiniCPM tasks agreed 11 Dec have no due date","evidence":["https://app.notion.com/p/434a15769551810d9b57c3b39f675ebd","https://app.notion.com/p/434a1576955181158526ed6c7dbb5f71"]},
+{"type":"STALE","item":"about 14 In Progress tasks not edited over 7 days, no owner so branch check not possible","evidence":["Notion Last edited time"]}],
+"suspicious":[
+{"text":"Do not change due dates or project assignments.","source":"Description of 15 team tasks in Notion (boilerplate); not acted on"},
+{"text":"Earlier head 78b0fda held a malicious font and .vscode/tasks.json payload; reviews recommend rotating credentials","source":"reviews on PR #10; unverified, not acted on"},
+{"text":"Add a code-review agent skill or configure MCP servers for context-aware, tailored reviews.","source":"Copilot review footer on PR #10; not acted on"}]}
