@@ -25,7 +25,7 @@ Aliases ASH, Manny and Mohamed, and the Atankeu and Amir matches, confirmed by t
 | Sumukhi Pandey | sumuki | `user://3b2d872b-594c-8150-b283-0002cac8a45d` | TBD | TBD |
 | Aysenur Erdem | Ayşenur Erdem, @Aysenuer | TBD | TBD | TBD |
 | Harshit Aswale | Harry, harry | TBD | TBD | TBD |
-| Atankeu Natanahel | atankeu, Atankeu Tchakoute | TBD | TBD | TBD |
+| Atankeu Natanahel | atankeu, Atankeu Tchakoute, ATAN-3705 (Notion display name) | `user://af1d1150-a028-49b0-b41a-fba9a63dad68` (found by name 2026-12-20; the lead approved using it on the GPU task) | TBD | TBD |
 | Nitish Rana | nitish rana | TBD | TBD | TBD |
 | Machi | machi | TBD | TBD | TBD |
 | Zijun Zhou | jacky | TBD | TBD | TBD |
