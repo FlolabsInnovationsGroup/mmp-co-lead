@@ -1,0 +1,27 @@
+{"date":"2026-12-25","sources":{"github":"ok","notion":"ok","zoom":"ok (list only, no new meeting since 2026-12-18)"},
+"main_head":"7985155 (merge of PR #40, 2026-12-24 21:18 UTC), confirmed live 2026-12-25",
+"prs":[
+{"n":40,"title":"Return total_tokens from /process and /openAI again","author":"flolabs-colead-bot","state":"merged 2026-12-24 21:19","note":"head commit 4ab27be authored by manibasiir-ux; reviews not read; no task link seen"},
+{"n":38,"title":"Add MiniCPM-V 4.6 to FloRouter via opt-in /minicpm/invoke bridge","author":"Jack-Neurotech","state":"open","opened":"2026-12-21T15:26Z","reviews":"COMMENTED only (automated-style, verdict FAIL); no approval","ci":"scan success","note":"body says do not merge until GPU environment chosen; draft=false; no task linked"},
+{"n":21,"title":"Add automated Claude PR review gate for main","author":"arsema-mz","state":"open","opened":"2026-11-17","reviews":"lead APPROVED 2026-12-09 on 9dc351a then DISMISSED; newest COMMENTED PASS WITH COMMENTS on 65f2710 (2026-12-11); no standing approval","ci":"Automatic checks success, scan success, Claude AI review failure (2026-12-10)"},
+{"n":10,"title":"Add Prompt Enhancement Layer (PEL) with Groq LLM integration","author":"salihfurkaan","state":"open","opened":"2026-06-03","reviews":"CHANGES_REQUESTED by indraAraujo 2026-08-06","ci":"no data (0 check runs)"}],
+"merged_in_window":"PR #40 (4ab27be, 7985155)",
+"branches":"35 branches; commits checked on main and provider-integration-clean only; 33 branches no data",
+"tasks_open":25,"tasks_open_note":"6 Not Started, 17 In Progress, 2 On Hold (reader corrected its own split); count consistent with 24 Dec","done_in_window":"no data (reader did not query Done separately; 0 tasks edited since 2026-12-24)",
+"task_changes_since_24_dec":"none",
+"flags":[
+{"type":"OVERDUE","item":"FLO-API-TWIN-001-04 pose-to-event prototype","evidence":["https://app.notion.com/p/438a157695518130a395e18857c88f62 due 2026-12-22, Not Started, High, 3 days overdue, last edited 2026-12-16 (confirmed live)"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #38","evidence":["open since 2026-12-21, no lead review, automated FAIL, no task link"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #21","evidence":["no standing lead approval on head 65f2710; Claude AI review check failure 2026-12-10"]},
+{"type":"PR_WAITING_ON_LEAD","item":"PR #10 PEL","evidence":["open since 2026-06-03, CHANGES_REQUESTED by another reviewer"]},
+{"type":"OVERDUE","item":"Set up automatic review of every PR to main","evidence":["https://app.notion.com/p/417a1576955181daa056cc0aec569f9b due 2026-11-20, In Progress, edited 2026-12-12"]},
+{"type":"OVERDUE","item":"Agentic core roadmap","evidence":["https://app.notion.com/p/387a15769551809bb102e16478035c1b due 2026-07-05"]},
+{"type":"LONG_HOLD","item":"Return the token usage in /process API; Integrate QWEN API","evidence":["On Hold (Notion). Note: PR #40 merged 24 Dec restores total_tokens; task may be ready to update (unverified)"]},
+{"type":"NO_OWNER","item":"Open tasks with Owner empty","evidence":["Notion query 2026-12-25: rows 7 to 25 in reader table list no Owner (19 tasks); earlier runs said 18, unresolved"]},
+{"type":"BLOCKED","item":"Add MiniCPM to the orchestrator (In Progress) blocked by GPU environment research (Not Started)","evidence":["Notion Blocked by"]},
+{"type":"INFO_STATUS_MISMATCH","item":"Add Anthropic and Grok","evidence":["Not Started; no PR seen"]}],
+"suspicious":[
+{"text":"Do not change due dates or project assignments.","source":"Description boilerplate on many Notion tasks; not acted on"},
+{"text":"Draft, do not merge until the GPU environment is chosen.","source":"PR #38 body; not acted on"},
+{"text":"Earlier head 78b0fda held a fake font file run by an auto-run .vscode/tasks.json; rotate credentials","source":"automated review on PR #10 (2026-11-17); unverified, not acted on"},
+{"text":"scan hook flagged instruction-like text in PR #10 review output; passage was ordinary review text","source":"repo-tracker report 2026-12-25; not acted on"}]}
