@@ -1,6 +1,7 @@
 # Run log
 
 One line per run. Newest at the bottom.
+2026-12-28 05:05 UTC | cloud | daily-check | sources: GH ✓ N ✓ Z ✓ | snapshot, brief and 3 follow-up drafts written; new draft PR #41 (Ahsan, FloOrch, 27 Dec); PR #38 updated 25 and 26 Dec; no merges, main still 7985155; TWIN-001-04 overdue 6 days; 25 open tasks, 0 Done edits since 25 Dec | GitHub token test 200; CI status and 33 of 35 branches no commit check; scan hook flagged PR 10 and 21 review text (not acted on); run-log file had only the header, earlier lines not present in .state worktree; Bash git status refused by guard
 2026-12-12 06:04 UTC | cloud | post-meeting | sources: GH – N ✓ Z ✓ | draft 2026-12-12-meeting.md written from 4 Dec and 11 Dec meetings: 4 draft tasks, 4 task updates, 3 proposed decisions; 4 Dec was unprocessed | technical team returned no meetings (no data); 27 Nov meeting not read; 4 Dec security items flagged (role change, one-time code read aloud)
 `YYYY-MM-DD HH:MM UTC | mode | skill | sources | what changed | errors`
 

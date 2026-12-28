@@ -1,0 +1,41 @@
+{"date": "2026-12-28", "run_start": "2026-12-28 05:05 UTC", "sources": {"github": "ok", "notion": "ok", "zoom": "ok (list only)"},
+ "main_head": "7985155 (PR #40, 2026-12-24 21:19 UTC); no commits on main in window",
+ "tasks_counts": {"In Progress": 17, "Not Started": 6, "On Hold": 2, "Done edited since 2026-12-25": 0},
+ "tasks_dec": [
+  {"name": "Researching and implementing omnigraph", "id": "40ba1576955180b4856ece98d0fbcc38", "status": "In Progress", "owner": "Matta Ganesh", "edited": "2026-12-19 22:04"},
+  {"name": "Set up automatic review of every PR to main", "id": "417a1576955181daa056cc0aec569f9b", "status": "In Progress", "owner": "Arsema Mandefro Zegeye", "due": "2026-11-20", "edited": "2026-12-12 10:05"},
+  {"name": "Add Anthropic and Grok to the Multimodal service", "id": "430a1576955181d7bf11d4bac606575a", "status": "Not Started", "owner": "Ofon Ignatius", "edited": "2026-12-19 21:54"},
+  {"name": "Research and recommend the GPU environment for MiniCPM", "id": "434a15769551810d9b57c3b39f675ebd", "status": "Not Started", "owner": "Wosheng Deng", "edited": "2026-12-27 05:44"},
+  {"name": "Add MiniCPM to the orchestrator", "id": "434a1576955181158526ed6c7dbb5f71", "status": "In Progress", "owner": "Ahsan Yasin", "blocked_by": "GPU research", "edited": "2026-12-21 15:39"},
+  {"name": "FLO-API-TWIN-001-04", "id": "438a157695518130a395e18857c88f62", "status": "Not Started", "owner": "Ahsan Yasin", "due": "2026-12-22", "edited": "2026-12-16 05:53"},
+  {"name": "Compare OpenRouter Auto Router with FloRouter", "id": "43ba157695518110915ccf2492346f83", "status": "Not Started", "owner": "Ahsan Yasin", "edited": "2026-12-21 05:55"}
+ ],
+ "tasks_older": "18 open tasks (16 In Progress/Not Started, 2 On Hold) created before Dec, no Owner, last edit before 2026-12-01; see Notion reader read 2026-12-28",
+ "branches": [
+  {"name": "florouter-main", "last_commit": "f8620e5 2026-12-27 17:36 UTC", "author": "Ahsan-Yasin"},
+  {"name": "feat/minicpm-florouter-bridge", "last_commit": "e4eb315 2026-12-25 17:03 UTC"}
+ ],
+ "branches_note": "35 branches; only the 2 above checked. Others: no data",
+ "prs": [
+  {"n": 41, "title": "Add FloOrch: orchestration of memory and buddies", "author": "Ahsan-Yasin", "state": "open, draft", "opened": "2026-12-27", "reviews": "none"},
+  {"n": 38, "title": "Add MiniCPM-V 4.6 to FloRouter via opt-in bridge", "author": "Jack-Neurotech", "state": "open", "opened": "2026-12-21", "reviews": "2 automated COMMENTED FAIL (21 and 26 Dec); no lead review"},
+  {"n": 21, "title": "Automated Claude PR review gate", "author": "arsema-mz", "state": "open", "opened": "2026-11-17", "reviews": "lead approval 9 Dec later DISMISSED; latest automated PASS WITH COMMENTS 11 Dec"},
+  {"n": 10, "title": "Prompt Enhancement Layer with Groq", "author": "salihfurkaan", "state": "open", "opened": "2026-06-03", "reviews": "CHANGES_REQUESTED by indraAraujo 2026-08-06"}
+ ],
+ "flags": [
+  {"type": "OVERDUE", "item": "FLO-API-TWIN-001-04", "evidence": ["due 2026-12-22, Not Started, High, edited 2026-12-16 (6 days overdue)"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #38", "evidence": ["open since 2026-12-21, no lead review, author pushed e4eb315 on 25 Dec"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #21", "evidence": ["lead approval dismissed 2026-12-09; open since 2026-11-17"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #10", "evidence": ["open since 2026-06-03, changes requested 2026-08-06"]},
+  {"type": "OVERDUE", "item": "Set up automatic review of every PR (task)", "evidence": ["due 2026-11-20, In Progress"]},
+  {"type": "OVERDUE", "item": "Agentic core roadmap", "evidence": ["due 2026-07-05, In Progress"]},
+  {"type": "BLOCKED", "item": "Add MiniCPM to the orchestrator", "evidence": ["Blocked by GPU research task, Not Started, last edited 2026-12-27"]},
+  {"type": "LONG_HOLD", "item": "Integrate QWEN API; Return the token usage in /process API", "evidence": ["On Hold (since date unknown); PR #40 restored total_tokens 2026-12-24, link unverified"]},
+  {"type": "NO_OWNER", "item": "18 older open tasks", "evidence": ["Owner empty, per Notion read 2026-12-28"]},
+  {"type": "NO_MATCH", "item": "PR #41 (draft)", "evidence": ["no linked Notion task found; FloOrch not in any task title"]}
+ ],
+ "not_checked": ["CI status of open PRs", "commits on 33 of 35 branches", "technical and PM Office meetings", "STALE/SILENT_BRANCH per owner"],
+ "suspicious": [
+  {"quote": "instruction-like text aimed at AI flagged by scan hook in reviews of PR #10 and PR #21 (excerpt truncated)", "source": "PR #10 review 5938837235, PR #21 review 6305286113", "action": "not acted on"}
+ ]
+}
