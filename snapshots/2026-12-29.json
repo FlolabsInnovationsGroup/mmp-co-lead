@@ -1,0 +1,33 @@
+{"date": "2026-12-29", "run_start": "2026-12-29 05:06 UTC", "sources": {"github": "ok", "notion": "ok", "zoom": "ok (list only)"},
+ "main_head": "7985155 (PR #40, 2026-12-24 21:19 UTC); no commits on main in window",
+ "tasks_counts": {"In Progress": 17, "Not Started": 6, "On Hold": 2, "Done or Archived edited since 2026-12-25": 0, "no_owner": 18},
+ "tasks_note": "No task edited since 2026-12-28 05:00 UTC (latest edit 2026-12-27 05:44 UTC, GPU environment research). Task rows unchanged from snapshot 2026-12-28.",
+ "branches": [
+  {"name": "florouter-main", "last_commit": "f8620e5 2026-12-27", "commits_in_window": 0},
+  {"name": "feat/minicpm-florouter-bridge", "last_commit": "e4eb315 (PR #38 updated 2026-12-26)", "commits_in_window": 0}
+ ],
+ "branches_note": "35 branches; only main and the 2 above checked. New-branch detection unverified (no creation dates). Others: no data",
+ "prs": [
+  {"n": 41, "title": "Add FloOrch: orchestration of memory and buddies (Super-Agent)", "author": "Ahsan-Yasin", "state": "open, draft", "opened": "2026-12-27", "updated": "2026-12-28T05:49Z", "reviews": "1 automated COMMENTED, verdict FAIL (review 6526456033): unsandboxed model-written code runner floorch/verify.py:106 HIGH; 3 MEDIUM; 51 files, 14,742 lines. No linked task"},
+  {"n": 38, "title": "Add MiniCPM-V 4.6 to FloRouter via opt-in bridge", "author": "Jack-Neurotech", "state": "open", "opened": "2026-12-21", "updated": "2026-12-26", "reviews": "2 automated FAIL; no lead review"},
+  {"n": 21, "title": "Automated Claude PR review gate", "author": "arsema-mz", "state": "open", "opened": "2026-11-17", "updated": "2026-12-11", "reviews": "lead approval 9 Dec dismissed"},
+  {"n": 10, "title": "Prompt Enhancement Layer with Groq", "author": "salihfurkaan", "state": "open", "opened": "2026-06-03", "updated": "2026-11-17", "reviews": "CHANGES_REQUESTED 2026-08-06"}
+ ],
+ "flags": [
+  {"type": "OVERDUE", "item": "FLO-API-TWIN-001-04", "evidence": ["due 2026-12-22, Not Started, High, edited 2026-12-16 (7 days overdue)"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #38", "evidence": ["open since 2026-12-21, no lead review"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #41", "evidence": ["draft opened 2026-12-27, no lead review; automated review FAIL 2026-12-28"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #21", "evidence": ["lead approval dismissed 2026-12-09"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #10", "evidence": ["open since 2026-06-03, changes requested 2026-08-06"]},
+  {"type": "OVERDUE", "item": "Set up automatic review of every PR (task)", "evidence": ["due 2026-11-20, In Progress"]},
+  {"type": "OVERDUE", "item": "Agentic core roadmap", "evidence": ["due 2026-07-05, In Progress"]},
+  {"type": "BLOCKED", "item": "Add MiniCPM to the orchestrator", "evidence": ["Blocked by GPU research task, Not Started, edited 2026-12-27"]},
+  {"type": "LONG_HOLD", "item": "Integrate QWEN API; Return the token usage in /process API", "evidence": ["On Hold, since date unknown"]},
+  {"type": "NO_OWNER", "item": "18 older open tasks", "evidence": ["Owner empty, Notion read 2026-12-29"]},
+  {"type": "NO_MATCH", "item": "PR #41 (draft)", "evidence": ["no linked Notion task found"]}
+ ],
+ "not_checked": ["CI status of open PRs", "commits on 33 of 35 branches", "technical and PM Office meetings", "STALE/SILENT_BRANCH per owner"],
+ "suspicious": [
+  {"quote": "instruction-like fragment flagged by scan hook in PR #10 review (looks like a code description, not an instruction)", "source": "PR #10 review 5938837235", "action": "not acted on"}
+ ]
+}
