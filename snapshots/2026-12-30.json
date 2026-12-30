@@ -1,0 +1,35 @@
+{"date": "2026-12-30", "run_start": "2026-12-30 05:06 UTC", "sources": {"github": "ok", "notion": "ok", "zoom": "ok (list only)"},
+ "main_head": "7985155 (PR #40, 2026-12-24 21:19 UTC); no commits on main in window",
+ "tasks_counts": {"In Progress": 19, "Not Started": 4, "On Hold": 2, "Done or Archived since 2026-12-29": 0, "no_owner": 18},
+ "tasks_note": "25 open team tasks (Notion read 2026-12-30). Edited since last check: GPU environment research (now In Progress, edited 2026-12-29 16:31 UTC), Anthropic and Grok providers task (In Progress, edited 2026-12-29 11:05 UTC), 'Multimodal Perception' (Not Started, no owner, edited 2026-12-30 03:38 UTC; content of edit unknown). Subagent said 16 rows had no Owner; recount from its table gives 18.",
+ "branches": [
+  {"name": "M4_ASH", "last_commit": "3a222c1 2026-12-29", "commits_in_window": 9, "note": "head of PR #42, likely new (36 branches now, 35 before; unverified which)"},
+  {"name": "florouter-main", "last_commit": "f8620e5 2026-12-27", "commits_in_window": 0},
+  {"name": "feat/minicpm-florouter-bridge", "last_commit": "e4eb315 (PR #38 updated 2026-12-26)", "commits_in_window": 0}
+ ],
+ "branches_note": "36 branches; only main and the 3 above checked. Others: no data",
+ "prs": [
+  {"n": 42, "title": "Add the M4 memory routes, and make failed AI answers real errors", "author": "Ahsan-Yasin", "state": "open", "opened": "2026-12-29", "updated": "2026-12-29T16:56Z", "reviews": "1 automated COMMENTED, PASS WITH COMMENTS (review 6548307028): 2 MEDIUM (failure-status change on /process and /openAI needs sign-off; memory routes send whole conversations over plain HTTP), LOW items; reviewer says CI green. No linked task found"},
+  {"n": 41, "title": "Add FloOrch: orchestration of memory and buddies (Super-Agent)", "author": "Ahsan-Yasin", "state": "open, draft", "opened": "2026-12-27", "updated": "2026-12-28T05:49Z", "reviews": "automated FAIL (review 6526456033): floorch/verify.py:106 HIGH; 3 MEDIUM. No linked task"},
+  {"n": 38, "title": "Add MiniCPM-V 4.6 to FloRouter via opt-in bridge", "author": "Jack-Neurotech", "state": "open", "opened": "2026-12-21", "updated": "2026-12-26", "reviews": "2 automated FAIL; latest says CI red at tests/provider_integration/test_import_safety.py:120 (reviewer's claim); no lead review"},
+  {"n": 21, "title": "Automated Claude PR review gate", "author": "arsema-mz", "state": "open", "opened": "2026-11-17", "updated": "2026-12-11", "reviews": "lead approval 9 Dec dismissed"},
+  {"n": 10, "title": "Prompt Enhancement Layer with Groq", "author": "salihfurkaan", "state": "open", "opened": "2026-06-03", "updated": "2026-11-17", "reviews": "CHANGES_REQUESTED 2026-08-06"}
+ ],
+ "flags": [
+  {"type": "OVERDUE", "item": "FLO-API-TWIN-001-04", "evidence": ["due 2026-12-22, Not Started, High, edited 2026-12-16 (8 days overdue)"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #38", "evidence": ["open since 2026-12-21, no lead review"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #41", "evidence": ["draft opened 2026-12-27, no lead review; automated FAIL"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #21", "evidence": ["lead approval dismissed 2026-12-09"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #10", "evidence": ["open since 2026-06-03, changes requested 2026-08-06"]},
+  {"type": "OVERDUE", "item": "Set up automatic review of every PR (task)", "evidence": ["due 2026-11-20, In Progress"]},
+  {"type": "OVERDUE", "item": "Agentic core roadmap", "evidence": ["due 2026-07-05, In Progress"]},
+  {"type": "BLOCKED", "item": "Add MiniCPM to the orchestrator", "evidence": ["Blocked by GPU research task, now In Progress, edited 2026-12-29"]},
+  {"type": "LONG_HOLD", "item": "Integrate QWEN API; Return the token usage in /process API", "evidence": ["On Hold, since date unknown"]},
+  {"type": "NO_OWNER", "item": "18 open tasks", "evidence": ["Owner empty, Notion read 2026-12-30"]},
+  {"type": "NO_MATCH", "item": "PR #41 (draft), PR #42", "evidence": ["no linked Notion task found (PR bodies not read for task links)"]}
+ ],
+ "not_checked": ["CI status of open PRs (only from review text)", "commits on 32 of 36 branches", "technical and PM Office meetings", "STALE/SILENT_BRANCH per owner", "PR #42 body for task link"],
+ "suspicious": [
+  {"quote": "fragment flagged by scan hook in PR #10 review: file list, reads as a code description, not an instruction", "source": "PR #10 review 5938837235", "action": "not acted on"}
+ ]
+}
