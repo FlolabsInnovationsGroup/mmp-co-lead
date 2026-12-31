@@ -1,0 +1,37 @@
+{"date": "2026-12-31", "run_start": "2026-12-31 05:06 UTC", "sources": {"github": "ok", "notion": "ok", "zoom": "not used"},
+ "main_head": "2ab7613 (merge PR #47, 2026-12-30 21:31 UTC); 7 commits on main in window, all by manibasiir-ux (merge commits by web-flow)",
+ "tasks_counts": {"In Progress": 19, "Not Started": 4, "On Hold": 2, "Done or Archived since 2026-12-29": 0, "no_owner": 18, "multi_owner": 0},
+ "tasks_note": "25 open team tasks (Notion read 2026-12-31, confirmed). No task edited since the 2026-12-30 snapshot except 'Multimodal Perception' (edited 2026-12-30 03:38 UTC, already known, change unknown). No task moved to Done.",
+ "branches": [
+  {"name": "provider-integration-clean", "last_commit": "5e64eec 2026-12-30", "commits_in_window": 4, "note": "merged to main by PRs #45, #46, #47"},
+  {"name": "florouter-minicpm", "last_commit": "f7caa56 2026-12-30 21:32", "commits_in_window": 2, "note": "head of PR #43"},
+  {"name": "M4_M2_ASH", "last_commit": "0ac1604 2026-12-30 12:44", "commits_in_window": 6, "note": "head of PR #44; likely the new branch (37 branches now, 36 before; unverified)"}
+ ],
+ "branches_note": "37 branches; only 3 branches plus main checked. Others: no data",
+ "prs": [
+  {"n": 44, "title": "Memory: M4 routes, M2 access and search library, and real errors for failed AI answers", "author": "Ahsan-Yasin", "state": "open, draft", "opened": "2026-12-30", "reviews": "none; body says approval needed from the lead and the backend owner; no linked task"},
+  {"n": 43, "title": "MiniCPM-V 4.6 through FloRouter, switched off by default (DO NOT MERGE until GPU environment chosen)", "author": "Ahsan-Yasin", "state": "open, draft", "opened": "2026-12-30", "updated": "2026-12-30T21:33Z", "reviews": "none", "linked_task": "Add MiniCPM to the orchestrator (named in body)"},
+  {"n": 41, "title": "Add FloOrch: orchestration of memory and buddies (Super-Agent)", "author": "Ahsan-Yasin", "state": "open, draft", "opened": "2026-12-27", "reviews": "automated FAIL 2026-12-28, none by lead; no linked task"},
+  {"n": 21, "title": "Add automated Claude PR review gate for main", "author": "arsema-mz", "state": "open", "opened": "2026-11-17", "updated": "2026-12-11", "reviews": "not fetched; mergeable_state blocked"},
+  {"n": 47, "state": "merged 2026-12-30 21:31", "title": "Accept up to 20 pictures on /process", "author": "flolabs-colead-bot"},
+  {"n": 46, "state": "merged 2026-12-30 20:38", "title": "Provider routes: configurable answer length and separate token counts", "author": "flolabs-colead-bot"},
+  {"n": 45, "state": "merged 2026-12-30 19:15", "title": "Return question and answer token counts from /process and /openAI", "author": "flolabs-colead-bot"},
+  {"n": 42, "state": "closed not merged 2026-12-30 10:45", "title": "M4 memory routes (replaced by #44)", "author": "Ahsan-Yasin"},
+  {"n": 38, "state": "closed not merged 2026-12-30 21:11", "title": "MiniCPM-V 4.6 via opt-in bridge (#43 can replace it)", "author": "Jack-Neurotech"},
+  {"n": 10, "state": "closed not merged 2026-12-30 20:22", "title": "Prompt Enhancement Layer with Groq", "author": "salihfurkaan"}
+ ],
+ "flags": [
+  {"type": "OVERDUE", "item": "FLO-API-TWIN-001-04", "evidence": ["due 2026-12-22, Not Started, High, edited 2026-12-16 (9 days overdue)"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #41", "evidence": ["draft opened 2026-12-27, no lead review; automated FAIL"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #21", "evidence": ["open since 2026-11-17, lead approval dismissed 2026-12-09; still open"]},
+  {"type": "PR_WAITING_ON_LEAD", "item": "PR #43, PR #44", "evidence": ["drafts opened 2026-12-30, under 2 days; both bodies ask for lead approval"]},
+  {"type": "OVERDUE", "item": "Set up automatic review of every pull request to main", "evidence": ["due 2026-11-20, In Progress"]},
+  {"type": "OVERDUE", "item": "Agentic core roadmap", "evidence": ["due 2026-07-05, In Progress"]},
+  {"type": "BLOCKED", "item": "Add MiniCPM to the orchestrator", "evidence": ["Blocked by GPU environment research (In Progress, edited 2026-12-29)"]},
+  {"type": "LONG_HOLD", "item": "Integrate QWEN API; Return the token usage in /process API", "evidence": ["On Hold, last edited 2026-07-11 and 2026-09-25"]},
+  {"type": "NO_OWNER", "item": "18 open tasks", "evidence": ["Owner empty, Notion read 2026-12-31"]},
+  {"type": "NO_MATCH", "item": "PRs #41, #44, #45, #46, #47", "evidence": ["no linked Notion task found in body"]}
+ ],
+ "not_checked": ["CI status of open PRs", "commits on 34 of 37 branches", "reviews on PR #21 and the merged PRs", "technical, PM Office and weekly meetings (Zoom not used)", "STALE/SILENT_BRANCH per owner"],
+ "suspicious": []
+}
