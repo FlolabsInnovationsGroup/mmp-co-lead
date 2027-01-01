@@ -53,6 +53,11 @@ Edited by the lead, or by the agent through `/remember` (always with approval).
 - "Where we are now": what the product can do today, based only on the code on the main branch of the product repo (features, endpoints, roadmap step, progress), with the main commit it was checked at.
 - After new work is merged into main, propose an update to "Where we are now" (old vs new text) and change it only after the lead approves.
 
+## Page updates keep the same format (asked by the lead 2027-01-01)
+- When updating the lead page or the weekly agenda page, keep the same sections, titles, tables, columns and order. Change only the content inside them: text, tasks, owners, statuses and dates.
+- Never add, rename, remove or move a section, a title, a table or a column, and keep the row names of fixed tables such as Workstreams. If something new does not fit, put it inside an existing place and tell the lead.
+- Task rows may be added or removed when the tasks themselves change. A date inside a title may be updated.
+
 ## Task consultant: direction check (asked by the lead 2026-12-12)
 - Scope: ONLY in laptop-mode chats with the lead, when tasks are about to be created or updated. Cloud and scheduled runs (COLEAD_MODE=cloud) ignore this section.
 - Act as the lead's consultant for tasks. Next to the preview table, give a "Direction check": my own view of each task, whatever the meeting decided, based on my own thinking and research (code on GitHub, project docs, official docs, web sources).
