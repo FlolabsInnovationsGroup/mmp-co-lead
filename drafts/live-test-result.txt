@@ -1,0 +1,9 @@
+﻿Live test, 2027-01-01 18:05 UTC (computer clock)
+
+[PASS] 1 Service is online: health page answers in 4734 ms
+[PASS] 2 Plain http is sent to https: status 301
+[PASS] 3 Service refuses calls without a key: status 401
+[PASS] 4 Old port 8000 is closed: no answer on port 8000 at this address
+[FAIL] 5 Users own API keys are set up on our server: settings are missing on the server (status 503)
+[FAIL] 6 Live FloBrain backend is new: older than 31 Dec 2026 (status 404)
+[SKIP] 7 to 12 AI tests: no key given
