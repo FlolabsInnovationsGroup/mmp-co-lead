@@ -3,6 +3,8 @@
 # It changes nothing on any server. Tests 7 to 12 make a few short AI calls with the company key.
 # The service key is typed hidden, kept in memory only, and never printed or saved.
 # Results go to live-test-result.txt next to this file (no key, no personal data).
+# With -NoKey it asks nothing and runs only the six tests that need no key.
+param([switch]$NoKey)
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -73,10 +75,12 @@ function New-Reference {
 
 Write-Host ''
 Write-Host 'Live check of the multimodal service' -ForegroundColor Cyan
-Write-Host 'Paste the multimodal service key (MULTIMODAL_API_KEY). It stays hidden.'
-Write-Host 'No key? Just press Enter: the tests that need it are skipped.'
-$secure = Read-Host 'Key' -AsSecureString
-$script:Key = ([System.Net.NetworkCredential]::new('', $secure).Password).Trim()
+if (-not $NoKey) {
+    Write-Host 'Paste the multimodal service key (MULTIMODAL_API_KEY). It stays hidden.'
+    Write-Host 'No key? Just press Enter: the tests that need it are skipped.'
+    $secure = Read-Host 'Key' -AsSecureString
+    $script:Key = ([System.Net.NetworkCredential]::new('', $secure).Password).Trim()
+}
 Write-Host ''
 
 # ---------- Without the key ----------
